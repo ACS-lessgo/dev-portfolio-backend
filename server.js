@@ -25,7 +25,7 @@ app.get("/api/lastfm/recent", async (req, res) => {
         user: LASTFM_USERNAME,
         api_key: LASTFM_API_KEY,
         format: "json",
-        limit: 10,
+        limit: 5,
       },
     })
 
@@ -47,7 +47,7 @@ app.get("/api/lastfm/recent", async (req, res) => {
 
 // Proxy for Top Data (Tracks & Artists)
 app.get("/api/lastfm/top", async (req, res) => {
-  const { period = "7day", limit = 10, type = "track" } = req.query
+  const { period = "7day", limit = 5, type = "track" } = req.query
   const method = type === "artist" ? "user.gettopartists" : "user.gettoptracks"
 
   try {
