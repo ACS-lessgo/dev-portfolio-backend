@@ -2,11 +2,17 @@ const express = require("express")
 const axios = require("axios")
 const dotenv = require("dotenv")
 const cors = require("cors")
+const { fetchTopAlbumsRaw } = require("./lastfmClient")
+const musicCache = require("./musicCache")
 
 dotenv.config()
 const app = express()
 app.use(cors())
 app.use(express.json())
+
+musicCache.startScheduler(
+  Number(process.env.MUSIC_CACHE_REFRESH_MS) || 6 * 60 * 60 * 1000,
+)
 
 const SPOTIFY_TOKEN_URL = "https://accounts.spotify.com/api/token"
 const SPOTIFY_NOW_PLAYING_URL =
@@ -96,6 +102,45 @@ app.get("/api/lastfm/user-info", async (req, res) => {
     })
   } catch (error) {
     res.status(500).json({ error: "Failed to fetch Last.fm user info" })
+  }
+})
+
+// Listening activity: daily counts (90d) + derived weekly trend, cached
+app.get("/api/lastfm/activity", (req, res) => {
+  musicCache.ensureFreshOrStale()
+  const daily = musicCache.getDailyCounts()
+  const weekly = musicCache.getWeeklyTrend()
+  res.json({
+    daily: daily.data,
+    weekly: weekly.data,
+    updatedAt: daily.updatedAt,
+  })
+})
+
+// Genre/tag cloud aggregated from top artists' tags, cached
+app.get("/api/lastfm/genres", (req, res) => {
+  musicCache.ensureFreshOrStale()
+  const genres = musicCache.getGenreCloud()
+  res.json({ tags: genres.data, updatedAt: genres.updatedAt })
+})
+
+// Top albums for the given period, fetched live (single Last.fm call, same
+// pattern as the existing /top route — not part of the heavy cache)
+app.get("/api/lastfm/top-albums", async (req, res) => {
+  const { period = "7day", limit = 10 } = req.query
+  try {
+    const albums = await fetchTopAlbumsRaw(period, limit)
+    res.json(
+      albums.map((album) => ({
+        name: album.name,
+        artist: album.artist?.name || album.artist?.["#text"] || album.artist,
+        playcount: parseInt(album.playcount, 10) || 0,
+        image: album.image?.[3]?.["#text"] || album.image?.[2]?.["#text"] || null,
+        url: album.url,
+      })),
+    )
+  } catch (error) {
+    res.status(500).json({ error: "Failed to fetch Last.fm top albums" })
   }
 })
 
