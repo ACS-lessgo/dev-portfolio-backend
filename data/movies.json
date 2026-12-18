@@ -1,0 +1,6892 @@
+[
+  {
+    "id": "mortal-kombat-ii-2026",
+    "title": "Mortal Kombat II",
+    "year": 2026,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Adventure"
+    ],
+    "tmdbId": 931285,
+    "note": "Just mortal kombat lol",
+    "rank": 10,
+    "poster": "/hwRdDFIhaEmpRgoki805YvyyjZf.jpg"
+  },
+  {
+    "id": "project-hail-mary-2026",
+    "title": "Project Hail Mary",
+    "year": 2026,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Science Fiction",
+      "Adventure"
+    ],
+    "tmdbId": 687163,
+    "note": "When can we travel in space T_T",
+    "rank": 20,
+    "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg"
+  },
+  {
+    "id": "the-furious-2026",
+    "title": "The Furious",
+    "year": 2026,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 1280738,
+    "rank": 36,
+    "note": "Action that doesn't waste your time , one of the best action seqs ive seen , insane shit",
+    "poster": "/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg"
+  },
+  {
+    "id": "dhurandhar-2025",
+    "title": "Dhurandhar",
+    "year": 2025,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 1291608,
+    "rank": 35,
+    "note": "The songs in this movie >>> drugs",
+    "poster": "/o16feum0OhGVWqV4Y8IyNiWg79W.jpg"
+  },
+  {
+    "id": "dune-part-two-2024",
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "status": "watched",
+    "tier": "SS",
+    "genres": [
+      "Science Fiction",
+      "Adventure"
+    ],
+    "tmdbId": 693134,
+    "note": "Addaam reshii a-zaanta!!",
+    "poster": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+    "rank": 9
+  },
+  {
+    "id": "sisu-2022",
+    "title": "Sisu",
+    "year": 2022,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Action",
+      "War"
+    ],
+    "tmdbId": 840326,
+    "rank": 32,
+    "note": "One guy who barely speaks any words kicks everyones ass. Perfect!!",
+    "poster": "/xgb30M1wL4nibyFvlHh3w4XlDYq.jpg"
+  },
+  {
+    "id": "top-gun-maverick-2022",
+    "title": "Top Gun: Maverick",
+    "year": 2022,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 361743,
+    "rank": 21,
+    "note": "A sequel that actually beats the original.",
+    "poster": "/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg"
+  },
+  {
+    "id": "dune-2021",
+    "title": "Dune",
+    "year": 2021,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Science Fiction",
+      "Adventure"
+    ],
+    "tmdbId": 438631,
+    "rank": 12,
+    "note": "Slow burner with Peak sound design.",
+    "poster": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg"
+  },
+  {
+    "id": "zack-snyder-s-justice-league-2021",
+    "title": "Zack Snyder's Justice League",
+    "year": 2021,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 791373,
+    "rank": 34,
+    "note": "Four hours and it earns every minute. Watched it on release day , can we have a movie genre called snyder atp",
+    "poster": "/tnAuB8q5vv7Ax9UAEje5Xi4BXik.jpg"
+  },
+  {
+    "id": "man-of-steel-2013",
+    "title": "Man of Steel",
+    "year": 2013,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 49521,
+    "rank": 33,
+    "note": "Henry n hans for the W",
+    "poster": "/8GFtkImmK0K1VaUChR0n9O61CFU.jpg"
+  },
+  {
+    "id": "battleship-2012",
+    "title": "Battleship",
+    "year": 2012,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Thriller",
+      "Action",
+      "Adventure"
+    ],
+    "tmdbId": 44833,
+    "note": "S tier Dumb fun. Mahalo, motherf—!",
+    "poster": "/9b0Im7SfedHiajTwzSL9zGyBI7M.jpg",
+    "rank": 109
+  },
+  {
+    "id": "the-amazing-spider-man-2012",
+    "title": "The Amazing Spider-Man",
+    "year": 2012,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 1930,
+    "rank": 102,
+    "note": "Underrated Spidey. Andrew Garfield nailed it.",
+    "poster": "/3zbb5XD0hEA8IpAcUmv1J9Rej3B.jpg"
+  },
+  {
+    "id": "tron-legacy-2010",
+    "title": "TRON: Legacy",
+    "year": 2010,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 20526,
+    "rank": 37,
+    "note": "I love Olivia Wilde.",
+    "poster": "/xcO8Uun0mfmE3N9CaiCy0tvjpiu.jpg"
+  },
+  {
+    "id": "300-2007",
+    "title": "300",
+    "year": 2007,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Adventure",
+      "War"
+    ],
+    "tmdbId": 1271,
+    "rank": 51,
+    "note": "Peak zack snyder",
+    "poster": "/h7Lcio0c9ohxPhSZg42eTlKIVVY.jpg"
+  },
+  {
+    "id": "the-matrix-1999",
+    "title": "The Matrix",
+    "year": 1999,
+    "status": "watched",
+    "tier": "SS",
+    "genres": [
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 603,
+    "note": "The one that started it all.",
+    "poster": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+    "rank": 11
+  },
+  {
+    "id": "backrooms-2026",
+    "title": "Backrooms",
+    "year": 2026,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "tmdbId": 1083381,
+    "rank": 106,
+    "note": "",
+    "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg"
+  },
+  {
+    "id": "colony-2026",
+    "title": "Colony",
+    "year": 2026,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Horror",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 1375646,
+    "note": "",
+    "poster": "/enz3WLx5QU1FUyhXZld04QWIc6N.jpg"
+  },
+  {
+    "id": "heart-of-the-beast-2026",
+    "title": "Heart of the Beast",
+    "year": 2026,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Thriller"
+    ],
+    "tmdbId": 1263337,
+    "rank": 107,
+    "note": "Man and dog.",
+    "poster": "/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg"
+  },
+  {
+    "id": "hope-2026",
+    "title": "Hope",
+    "year": 2026,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Science Fiction",
+      "Mystery",
+      "Action"
+    ],
+    "tmdbId": 1058424,
+    "note": "30min alien chase sequence, people gonna sleep off atp.",
+    "poster": "/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg"
+  },
+  {
+    "id": "lee-cronin-s-the-mummy-2026",
+    "title": "Lee Cronin's The Mummy",
+    "year": 2026,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "tmdbId": 1304313,
+    "rank": 34,
+    "note": "Most disgusting things u can imagine is in this",
+    "poster": "/lTQoEczVEnkuxHFEGgWYfJB98tL.jpg"
+  },
+  {
+    "id": "michael-2026",
+    "title": "Michael",
+    "year": 2026,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Music",
+      "Drama"
+    ],
+    "tmdbId": 936075,
+    "rank": 14,
+    "note": "Mehh movie.",
+    "poster": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg"
+  },
+  {
+    "id": "resident-evil-2026",
+    "title": "Resident Evil",
+    "year": 2026,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Horror",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "tmdbId": 1423191,
+    "note": "Most clueless MC.",
+    "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+    "rank": 112
+  },
+  {
+    "id": "how-to-train-your-dragon-2025",
+    "title": "How to Train Your Dragon",
+    "year": 2025,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Fantasy",
+      "Family",
+      "Action"
+    ],
+    "tmdbId": 1087192,
+    "rank": 78,
+    "note": "Ntg original.",
+    "poster": "/53dsJ3oEnBhTBVMigWJ9tkA5bzJ.jpg"
+  },
+  {
+    "id": "now-you-see-me-now-you-don-t-2025",
+    "title": "Now You See Me: Now You Don't",
+    "year": 2025,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Mystery"
+    ],
+    "tmdbId": 425274,
+    "note": "easy timepass.",
+    "poster": "/oD3Eey4e4Z259XLm3eD3WGcoJAh.jpg"
+  },
+  {
+    "id": "superman-2025",
+    "title": "Superman",
+    "year": 2025,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "tmdbId": 1061474,
+    "rank": 101,
+    "note": "Hopeful, colourful Superman. Krypto steals it. Treats supe like a human rather than god among men",
+    "poster": "/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg"
+  },
+  {
+    "id": "tron-ares-2025",
+    "title": "TRON: Ares",
+    "year": 2025,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "tmdbId": 533533,
+    "rank": 2,
+    "note": "Jared leto in this movie is hot garbage. Just delete this movie plz",
+    "poster": "/chpWmskl3aKm1aTZqUHRCtviwPy.jpg"
+  },
+  {
+    "id": "weapons-2025",
+    "title": "Weapons",
+    "year": 2025,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "tmdbId": 1078605,
+    "rank": 47,
+    "note": "Creepy shit.",
+    "poster": "/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg"
+  },
+  {
+    "id": "godzilla-x-kong-the-new-empire-2024",
+    "title": "Godzilla x Kong: The New Empire",
+    "year": 2024,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 823464,
+    "note": "Gojira gang ?",
+    "poster": "/z1p34vh7dEOnLDmyCrlUVLuoDzd.jpg"
+  },
+  {
+    "id": "marco-2024",
+    "title": "Marco",
+    "year": 2024,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 1186350,
+    "rank": 3,
+    "note": "Bro dresses up after his entire family gets killed to fight again, tf is this shit",
+    "poster": "/il3ao5gcF6fZNqo1o9o7lusmEyU.jpg"
+  },
+  {
+    "id": "monkey-man-2024",
+    "title": "Monkey Man",
+    "year": 2024,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 560016,
+    "note": "Dev Patel's strikes again with his poverty porn movies.",
+    "poster": "/4lhR4L2vzzjl68P1zJyCH755Oz4.jpg"
+  },
+  {
+    "id": "john-wick-chapter-4-2023",
+    "title": "John Wick: Chapter 4",
+    "year": 2023,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 603692,
+    "rank": 18,
+    "note": "Ridiculous body count and bro watch the stairs please.",
+    "poster": "/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg"
+  },
+  {
+    "id": "bhediya-2022",
+    "title": "Bhediya",
+    "year": 2022,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ],
+    "tmdbId": 799177,
+    "rank": 10,
+    "note": "Desi werewolf, watched it cz found kriti cute lmao.",
+    "poster": "/iZtq44ZmxBW0E3tAeLG6UdJe9aj.jpg"
+  },
+  {
+    "id": "the-gangster-the-cop-the-devil-2019",
+    "title": "The Gangster, the Cop, the Devil",
+    "year": 2019,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 581528,
+    "rank": 19,
+    "note": "Aura farming.",
+    "poster": "/oHlM4abRm6BzrRcz9Nup1uidw9H.jpg"
+  },
+  {
+    "id": "the-last-witch-hunter-2015",
+    "title": "The Last Witch Hunter",
+    "year": 2015,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Fantasy",
+      "Action",
+      "Adventure"
+    ],
+    "tmdbId": 274854,
+    "note": "Vin Diesel hunting witches. Cheesy and fun.",
+    "poster": "/dS9YdnJkxtKE2PKCSsxTaO7Jpf5.jpg"
+  },
+  {
+    "id": "pacific-rim-2013",
+    "title": "Pacific Rim",
+    "year": 2013,
+    "status": "watched",
+    "tier": "SS",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "tmdbId": 68726,
+    "note": "Lord Guillermo del Toro , peak fiction ever made",
+    "poster": "/mmznhaQDwlHWpUwKuNxtQiubbmM.jpg",
+    "rank": 12
+  },
+  {
+    "id": "the-lord-of-the-rings-the-return-of-the-king-2003",
+    "title": "The Lord of the Rings: The Return of the King",
+    "year": 2003,
+    "status": "watched",
+    "tier": "SS",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "tmdbId": 122,
+    "rank": 3,
+    "note": "Muster the Rohirrim son",
+    "poster": "/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg"
+  },
+  {
+    "id": "avatar-aang-the-last-airbender-2026",
+    "title": "Avatar Aang: The Last Airbender",
+    "year": 2026,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "tmdbId": 980431,
+    "note": "Nostalgic return to the Avatar world.",
+    "poster": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg"
+  },
+  {
+    "id": "dhurandhar-the-revenge-2026",
+    "title": "Dhurandhar: The Revenge",
+    "year": 2026,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 1582770,
+    "note": "Bigger and bloodier second round.",
+    "poster": "/ov8vrRLZGoXHpYjSY9Vpv1tHJX7.jpg",
+    "rank": 12
+  },
+  {
+    "id": "shelter-2026",
+    "title": "Shelter",
+    "year": 2026,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 1290821,
+    "note": "Jason Statham playing as Jason Statham in a Jason Statham movie",
+    "poster": "/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg"
+  },
+  {
+    "id": "demon-slayer-kimetsu-no-yaiba-infinity-castle-2025",
+    "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "year": 2025,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Animation",
+      "Action",
+      "Fantasy"
+    ],
+    "tmdbId": 1311031,
+    "rank": 35,
+    "note": "The animation is unreal, the fights are art.",
+    "poster": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg"
+  },
+  {
+    "id": "jurassic-world-rebirth-2025",
+    "title": "Jurassic World Rebirth",
+    "year": 2025,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "tmdbId": 1234821,
+    "note": "More dinos, same formula, still fun.",
+    "poster": "/1RICxzeoNCAO5NpcRMIgg1XT6fm.jpg"
+  },
+  {
+    "id": "karate-kid-legends-2025",
+    "title": "Karate Kid: Legends",
+    "year": 2025,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "tmdbId": 1011477,
+    "rank": 6,
+    "note": "",
+    "poster": "/c90Lt7OQGsOmhv6x4JoFdoHzw5l.jpg"
+  },
+  {
+    "id": "the-conjuring-last-rites-2025",
+    "title": "The Conjuring: Last Rites",
+    "year": 2025,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Horror"
+    ],
+    "tmdbId": 1038392,
+    "rank": 14,
+    "note": "predictable horror everyones dumb in this movie",
+    "poster": "/byWgphT74ClOVa8EOGzYDkl8DVL.jpg"
+  },
+  {
+    "id": "blue-lock-the-movie-episode-nagi-2024",
+    "title": "BLUE LOCK THE MOVIE -EPISODE NAGI-",
+    "year": 2024,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Animation",
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 1104844,
+    "note": "",
+    "poster": "/yZYZqT1f6rddhiSdjl8NVVCoZKE.jpg"
+  },
+  {
+    "id": "furiosa-a-mad-max-saga-2024",
+    "title": "Furiosa: A Mad Max Saga",
+    "year": 2024,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "tmdbId": 786892,
+    "rank": 23,
+    "note": "Mad Max it is what it is.",
+    "poster": "/iADOJ8Zymht2JPMoy3R7xceZprc.jpg"
+  },
+  {
+    "id": "ready-player-one-2018",
+    "title": "Ready Player One",
+    "year": 2018,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 333339,
+    "rank": 48,
+    "note": "Pop culture Easter egg hunt.",
+    "poster": "/pU1ULUq8D3iRxl1fdX2lZIzdHuI.jpg"
+  },
+  {
+    "id": "king-arthur-legend-of-the-sword-2017",
+    "title": "King Arthur: Legend of the Sword",
+    "year": 2017,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "tmdbId": 274857,
+    "note": "Guy Ritchie's loud, stylish Arthur. Daniel pembertons insane music",
+    "poster": "/9kKXH6eJpzoFGhCbTN3FVwSQK3n.jpg"
+  },
+  {
+    "id": "dracula-untold-2014",
+    "title": "Dracula Untold",
+    "year": 2014,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Horror",
+      "Action",
+      "Fantasy"
+    ],
+    "tmdbId": 49017,
+    "note": "Dark take on Vlad but fun.",
+    "poster": "/bR5WxAytrI8fgoxNhaxey6bxicZ.jpg"
+  },
+  {
+    "id": "the-maze-runner-2014",
+    "title": "The Maze Runner",
+    "year": 2014,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "tmdbId": 198663,
+    "note": "bring back the dystopian world survival movies please, the sequels lost it.",
+    "poster": "/ode14q7WtDugFDp78fo9lCsmay9.jpg",
+    "rank": 57
+  },
+  {
+    "id": "rush-2013",
+    "title": "Rush",
+    "year": 2013,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Drama",
+      "Action"
+    ],
+    "tmdbId": 96721,
+    "rank": 16,
+    "note": "Brühl as nikki lauda is goated. Insane sound tracks must add in ur playlists",
+    "poster": "/yqR7mzBKCv1ih6F2cXa0I8vFh3v.jpg"
+  },
+  {
+    "id": "immortals-2011",
+    "title": "Immortals",
+    "year": 2011,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Fantasy",
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 37958,
+    "rank": 17,
+    "note": "Gorgeous visuals. young henry does well",
+    "poster": "/2oo3JspWdCHj3RClVjT4gp4u2b0.jpg"
+  },
+  {
+    "id": "the-dark-knight-2008",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "status": "watched",
+    "tier": "SS",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 155,
+    "note": "Heath Ledger's Joker is the whole movie.",
+    "poster": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "rank": 2
+  },
+  {
+    "id": "the-matrix-reloaded-2003",
+    "title": "The Matrix Reloaded",
+    "year": 2003,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 604,
+    "rank": 67,
+    "note": "The highway chase is the main event.",
+    "poster": "/8xEVAe84zlL9rkfYT6dZXero4KK.jpg"
+  },
+  {
+    "id": "the-lord-of-the-rings-the-two-towers-2002",
+    "title": "The Lord of the Rings: The Two Towers",
+    "year": 2002,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "tmdbId": 121,
+    "rank": 1,
+    "note": "Helm's Deep, still unmatched.",
+    "poster": "/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg"
+  },
+  {
+    "id": "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "tmdbId": 120,
+    "rank": 3,
+    "note": "The one that made the world feel real.",
+    "poster": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg"
+  },
+  {
+    "id": "greenland-2-migration-2026",
+    "title": "Greenland 2: Migration",
+    "year": 2026,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Adventure",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "tmdbId": 840464,
+    "note": "Disaster survival ntg special.",
+    "poster": "/z2tqCJLsw6uEJ8nJV8BsQXGa3dr.jpg"
+  },
+  {
+    "id": "karuppu-2026",
+    "title": "Karuppu",
+    "year": 2026,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "tmdbId": 1367220,
+    "rank": 20,
+    "note": "My mum made me watch this shit.",
+    "poster": "/4KZXlZ5tTT6ghbW77gS4hSLkCd7.jpg"
+  },
+  {
+    "id": "masters-of-the-universe-2026",
+    "title": "Masters of the Universe",
+    "year": 2026,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "tmdbId": 454639,
+    "rank": 1,
+    "note": "Green screen garbage. Only watched for childhood nostalgia",
+    "poster": "/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg"
+  },
+  {
+    "id": "ballerina-2025",
+    "title": "Ballerina",
+    "year": 2025,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 541671,
+    "rank": 6,
+    "note": "",
+    "poster": "/2VUmvqsHb6cEtdfscEA6fqqVzLg.jpg"
+  },
+  {
+    "id": "chainsaw-man-the-movie-reze-arc-2025",
+    "title": "Chainsaw Man - The Movie: Reze Arc",
+    "year": 2025,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Animation",
+      "Action",
+      "Romance"
+    ],
+    "tmdbId": 1218925,
+    "rank": 80,
+    "note": "The Reze arc is pure chaos and heartbreak.",
+    "poster": "/jRCu8F0nypHTj9O2ofVZ42FcPER.jpg"
+  },
+  {
+    "id": "nobody-2-2025",
+    "title": "Nobody 2",
+    "year": 2025,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 1007734,
+    "rank": 7,
+    "note": "just about 90 minutes of punching.",
+    "poster": "/svXVRoRSu6zzFtCzkRsjZS7Lqpd.jpg"
+  },
+  {
+    "id": "predator-badlands-2025",
+    "title": "Predator: Badlands",
+    "year": 2025,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "tmdbId": 1242898,
+    "rank": 5,
+    "note": "Predator as the hero is a fresh angle.",
+    "poster": "/pHpq9yNUIo6aDoCXEBzjSolywgz.jpg"
+  },
+  {
+    "id": "sisu-road-to-revenge-2025",
+    "title": "Sisu: Road to Revenge",
+    "year": 2025,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "War"
+    ],
+    "tmdbId": 1223601,
+    "rank": 4,
+    "note": "More of the same, still entertaining.",
+    "poster": "/roCMOuMQ55Z2TxVx1vZZTevlo0n.jpg"
+  },
+  {
+    "id": "thamma-2025",
+    "title": "Thamma",
+    "year": 2025,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Comedy",
+      "Horror"
+    ],
+    "tmdbId": 1196364,
+    "rank": 11,
+    "note": "Just why.",
+    "poster": "/udkbDwBbysCGEydt0FHnl9dVO2k.jpg"
+  },
+  {
+    "id": "the-matrix-resurrections-2021",
+    "title": "The Matrix Resurrections",
+    "year": 2021,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "tmdbId": 624860,
+    "rank": 0,
+    "note": "Messy, but I watched it till the end.",
+    "poster": "/8c4a8kE7PizaGQQnditMmI1xbRp.jpg"
+  },
+  {
+    "id": "spider-man-into-the-spider-verse-2018",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "tmdbId": 324857,
+    "rank": 2,
+    "note": "The look is incredible. Honestly deserves a higher spot.",
+    "poster": "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg"
+  },
+  {
+    "id": "the-amazing-spider-man-2-2014",
+    "title": "The Amazing Spider-Man 2",
+    "year": 2014,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 102382,
+    "note": "why does it end this way.",
+    "poster": "/bU7nTmvmy0h3VUP01v1T2imgH6N.jpg",
+    "rank": 104
+  },
+  {
+    "id": "the-hobbit-the-battle-of-the-five-armies-2014",
+    "title": "The Hobbit: The Battle of the Five Armies",
+    "year": 2014,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 122917,
+    "rank": 14,
+    "note": "Big CGI battle.",
+    "poster": "/xT98tLqatZPQApyRmlPL12LtiWp.jpg"
+  },
+  {
+    "id": "the-hobbit-the-desolation-of-smaug-2013",
+    "title": "The Hobbit: The Desolation of Smaug",
+    "year": 2013,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "tmdbId": 57158,
+    "rank": 13,
+    "note": "",
+    "poster": "/xQYiXsheRCDBA39DOrmaw1aSpbk.jpg"
+  },
+  {
+    "id": "the-hobbit-an-unexpected-journey-2012",
+    "title": "The Hobbit: An Unexpected Journey",
+    "year": 2012,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "tmdbId": 49051,
+    "note": "Long road to the mountain",
+    "poster": "/yHA9Fc37VmpUA5UncTxxo3rTGVA.jpg"
+  },
+  {
+    "id": "the-matrix-revolutions-2003",
+    "title": "The Matrix Revolutions",
+    "year": 2003,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 605,
+    "note": "Neo versus Smith deserved a better movie.",
+    "poster": "/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg"
+  },
+  {
+    "id": "fight-club-1999",
+    "title": "Fight Club",
+    "year": 1999,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "tmdbId": 550,
+    "rank": 2,
+    "note": "First rule, you know the rest.",
+    "poster": "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg"
+  },
+  {
+    "id": "the-devil-s-advocate-1997",
+    "title": "The Devil's Advocate",
+    "year": 1997,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Horror"
+    ],
+    "tmdbId": 1813,
+    "rank": 46,
+    "note": "Pacino chewing every scene as the devil.",
+    "poster": "/5ZzBGpxy55OQzHxKVY11IpY6a0o.jpg"
+  },
+  {
+    "id": "dc-2026",
+    "title": "DC",
+    "year": 2026,
+    "status": "watchlist",
+    "genres": [
+      "Romance",
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 1479832,
+    "note": "Queued up, curious about this one.",
+    "poster": "/8k71CD24GIAmEFgHYRhqFvwbXH8.jpg"
+  },
+  {
+    "id": "disclosure-day-2026",
+    "title": "Disclosure Day",
+    "year": 2026,
+    "status": "watchlist",
+    "genres": [
+      "Science Fiction",
+      "Thriller"
+    ],
+    "tmdbId": 1275779,
+    "note": "Spielberg and aliens? Sold.",
+    "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg"
+  },
+  {
+    "id": "anaconda-2025",
+    "title": "Anaconda",
+    "year": 2025,
+    "status": "watchlist",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Horror"
+    ],
+    "tmdbId": 1234731,
+    "note": "Comedy reboot of a cheesy classic. Brain off.",
+    "poster": "/hBxN6dwrANN1ic3a4G9x6JZcR3C.jpg"
+  },
+  {
+    "id": "f1-2025",
+    "title": "F1",
+    "year": 2025,
+    "status": "watched",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 911430,
+    "note": "Brad Pitt, real cars, loud speakers needed.",
+    "poster": "/9PXZIUsSDh4alB80jheWX4fhZmy.jpg",
+    "tier": "B",
+    "rank": 79
+  },
+  {
+    "id": "one-battle-after-another-2025",
+    "title": "One Battle After Another",
+    "year": 2025,
+    "status": "watchlist",
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Action"
+    ],
+    "tmdbId": 1054867,
+    "note": "Paul Thomas Anderson plus DiCaprio, big hype.",
+    "poster": "/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg"
+  },
+  {
+    "id": "the-running-man-2025",
+    "title": "The Running Man",
+    "year": 2025,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "tmdbId": 798645,
+    "note": "Edgar Wright takes on the classic.",
+    "poster": "/dKL78O9zxczVgjtNcQ9UkbYLzqX.jpg"
+  },
+  {
+    "id": "spider-man-across-the-spider-verse-2023",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "status": "watched",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "tmdbId": 569094,
+    "note": "",
+    "poster": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+    "tier": "B",
+    "rank": 1
+  },
+  {
+    "id": "all-quiet-on-the-western-front-2022",
+    "title": "All Quiet on the Western Front",
+    "year": 2022,
+    "status": "watchlist",
+    "genres": [
+      "War",
+      "History",
+      "Drama"
+    ],
+    "tmdbId": 49046,
+    "note": "The war drama everyone says to watch on a bad day.",
+    "poster": "/2IRjbi9cADuDMKmHdLK7LaqQDKA.jpg"
+  },
+  {
+    "id": "maze-runner-the-death-cure-2018",
+    "title": "Maze Runner: The Death Cure",
+    "year": 2018,
+    "status": "watched",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "tmdbId": 336843,
+    "note": "",
+    "poster": "/s8K0US4tUEoOrQ1LDh0eppuwGDx.jpg",
+    "tier": "C"
+  },
+  {
+    "id": "maze-runner-the-scorch-trials-2015",
+    "title": "Maze Runner: The Scorch Trials",
+    "year": 2015,
+    "status": "watched",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 294254,
+    "note": "Next in the Maze Runner queue.",
+    "poster": "/mYw7ZyejqSCPFlrT2jHZOESZDU3.jpg",
+    "tier": "C"
+  },
+  {
+    "id": "jin-roh-the-wolf-brigade-1999",
+    "title": "Jin-Roh: The Wolf Brigade",
+    "year": 1999,
+    "status": "watchlist",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Romance"
+    ],
+    "tmdbId": 823,
+    "note": "Cult anime classic on the list.",
+    "poster": "/63EMBxmcafkc4cWuUWQh2Ttd2jh.jpg"
+  },
+  {
+    "id": "abraham-lincoln-vampire-hunter-2012",
+    "title": "Abraham Lincoln: Vampire Hunter",
+    "year": 2012,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Horror"
+    ],
+    "tmdbId": 72331,
+    "note": "",
+    "poster": "/qv8deK0ZmutAuEpejruQKApIy6r.jpg"
+  },
+  {
+    "id": "heat-1995",
+    "title": "Heat",
+    "year": 1995,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "tmdbId": 949,
+    "note": "",
+    "poster": "/umSVjVdbVwtx5ryCA2QXL44Durm.jpg",
+    "rank": 8
+  },
+  {
+    "id": "the-king-2019",
+    "title": "The King",
+    "year": 2019,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "tmdbId": 504949,
+    "note": "",
+    "poster": "/8u0QBGUbZcBW59VEAdmeFl9g98N.jpg",
+    "rank": 105
+  },
+  {
+    "id": "the-raid-2012",
+    "title": "The Raid",
+    "year": 2012,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 94329,
+    "note": "",
+    "poster": "/Abnm1Ws3JH0ReCfEhLMPwPcMcGO.jpg",
+    "rank": 22
+  },
+  {
+    "id": "the-godfather-1972",
+    "title": "The Godfather",
+    "year": 1972,
+    "status": "watched",
+    "tier": "SS",
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "tmdbId": 238,
+    "note": "",
+    "poster": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+    "rank": 1
+  },
+  {
+    "id": "alien-1979",
+    "title": "Alien",
+    "year": 1979,
+    "status": "watched",
+    "tier": "SS",
+    "genres": [
+      "Horror",
+      "Science Fiction"
+    ],
+    "tmdbId": 348,
+    "note": "",
+    "poster": "/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+    "rank": 6
+  },
+  {
+    "id": "blade-runner-1982",
+    "title": "Blade Runner",
+    "year": 1982,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Science Fiction",
+      "Drama",
+      "Thriller"
+    ],
+    "tmdbId": 78,
+    "note": "",
+    "poster": "/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+    "rank": 6
+  },
+  {
+    "id": "parasite-2019",
+    "title": "Parasite",
+    "year": 2019,
+    "status": "watched",
+    "tier": "SS",
+    "genres": [
+      "Comedy",
+      "Thriller",
+      "Drama"
+    ],
+    "tmdbId": 496243,
+    "note": "",
+    "poster": "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+    "rank": 4
+  },
+  {
+    "id": "3-idiots-2009",
+    "title": "3 Idiots",
+    "year": 2009,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tmdbId": 20453,
+    "note": "",
+    "poster": "/66A9MqXOyVFCssoloscw79z8Tew.jpg",
+    "rank": 10
+  },
+  {
+    "id": "your-name-2016",
+    "title": "Your Name.",
+    "year": 2016,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Animation",
+      "Romance",
+      "Drama"
+    ],
+    "tmdbId": 372058,
+    "note": "",
+    "poster": "/vfJFJPepRKapMd5G2ro7klIRysq.jpg",
+    "rank": 1
+  },
+  {
+    "id": "wall-e-2008",
+    "title": "WALL·E",
+    "year": 2008,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Animation",
+      "Family",
+      "Science Fiction"
+    ],
+    "tmdbId": 10681,
+    "note": "",
+    "poster": "/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+    "rank": 3
+  },
+  {
+    "id": "oldboy-2003",
+    "title": "Oldboy",
+    "year": 2003,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Mystery"
+    ],
+    "tmdbId": 670,
+    "note": "",
+    "poster": "/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg",
+    "rank": 5
+  },
+  {
+    "id": "inception-2010",
+    "title": "Inception",
+    "year": 2010,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "tmdbId": 27205,
+    "note": "",
+    "poster": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+    "rank": 4
+  },
+  {
+    "id": "prisoners-2013",
+    "title": "Prisoners",
+    "year": 2013,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Drama",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 146233,
+    "note": "",
+    "poster": "/uhviyknTT5cEQXbn6vWIqfM4vGm.jpg",
+    "rank": 17
+  },
+  {
+    "id": "interstellar-2014",
+    "title": "Interstellar",
+    "year": 2014,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Science Fiction"
+    ],
+    "tmdbId": 157336,
+    "note": "",
+    "poster": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+    "rank": 38
+  },
+  {
+    "id": "mad-max-fury-road-2015",
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "status": "watched",
+    "tier": "SS",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 76341,
+    "note": "",
+    "poster": "/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
+    "rank": 7
+  },
+  {
+    "id": "gladiator-2000",
+    "title": "Gladiator",
+    "year": 2000,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Action",
+      "Drama",
+      "Adventure"
+    ],
+    "tmdbId": 98,
+    "note": "",
+    "poster": "/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
+    "rank": 7
+  },
+  {
+    "id": "blade-runner-2049-2017",
+    "title": "Blade Runner 2049",
+    "year": 2017,
+    "status": "watched",
+    "tier": "SS",
+    "genres": [
+      "Science Fiction",
+      "Drama"
+    ],
+    "tmdbId": 335984,
+    "note": "",
+    "poster": "/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+    "rank": 8
+  },
+  {
+    "id": "arrival-2016",
+    "title": "Arrival",
+    "year": 2016,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Drama",
+      "Science Fiction",
+      "Mystery"
+    ],
+    "tmdbId": 329865,
+    "note": "",
+    "poster": "/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
+    "rank": 6
+  },
+  {
+    "id": "zodiac-2007",
+    "title": "Zodiac",
+    "year": 2007,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "tmdbId": 1949,
+    "note": "",
+    "poster": "/6YmeO4pB7XTh8P8F960O1uA14JO.jpg",
+    "rank": 7
+  },
+  {
+    "id": "die-hard-1988",
+    "title": "Die Hard",
+    "year": 1988,
+    "status": "watched",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 562,
+    "note": "The Die Hard. Shoeless, sarcastic, and still the best Christmas movie.",
+    "poster": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+    "tier": "S",
+    "rank": 23
+  },
+  {
+    "id": "terminator-2-judgment-day-1991",
+    "title": "Terminator 2: Judgment Day",
+    "year": 1991,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "tmdbId": 280,
+    "note": "",
+    "poster": "/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+    "rank": 10
+  },
+  {
+    "id": "se7en-1995",
+    "title": "Se7en",
+    "year": 1995,
+    "status": "watchlist",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "tmdbId": 807,
+    "note": "",
+    "poster": "/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+    "queue": 1
+  },
+  {
+    "id": "memento-2000",
+    "title": "Memento",
+    "year": 2000,
+    "status": "watchlist",
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "tmdbId": 77,
+    "note": "",
+    "poster": "/nzlv62aC0octS5AklAiWpXLX9Z0.jpg"
+  },
+  {
+    "id": "no-country-for-old-men-2007",
+    "title": "No Country for Old Men",
+    "year": 2007,
+    "status": "watchlist",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "tmdbId": 6977,
+    "note": "",
+    "poster": "/6d5XOczc226jECq0LIX0siKtgHR.jpg"
+  },
+  {
+    "id": "goodfellas-1990",
+    "title": "GoodFellas",
+    "year": 1990,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "tmdbId": 769,
+    "note": "",
+    "poster": "/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg"
+  },
+  {
+    "id": "the-departed-2006",
+    "title": "The Departed",
+    "year": 2006,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 1422,
+    "note": "",
+    "poster": "/nT97ifVT2J1yMQmeq20Qblg61T.jpg"
+  },
+  {
+    "id": "the-shawshank-redemption-1994",
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "tmdbId": 278,
+    "note": "",
+    "poster": "/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+    "queue": 6
+  },
+  {
+    "id": "the-silence-of-the-lambs-1991",
+    "title": "The Silence of the Lambs",
+    "year": 1991,
+    "status": "watchlist",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "tmdbId": 274,
+    "note": "",
+    "poster": "/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg"
+  },
+  {
+    "id": "seven-samurai-1954",
+    "title": "Seven Samurai",
+    "year": 1954,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 346,
+    "note": "",
+    "poster": "/lOMGc8bnSwQhS4XyE1S99uH8NXf.jpg"
+  },
+  {
+    "id": "apocalypse-now-1979",
+    "title": "Apocalypse Now",
+    "year": 1979,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "tmdbId": 28,
+    "note": "",
+    "poster": "/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg"
+  },
+  {
+    "id": "dunkirk-2017",
+    "title": "Dunkirk",
+    "year": 2017,
+    "status": "watchlist",
+    "genres": [
+      "War",
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 374720,
+    "note": "",
+    "poster": "/b4Oe15CGLL61Ped0RAS9JpqdmCt.jpg",
+    "queue": 8
+  },
+  {
+    "id": "1917-2019",
+    "title": "1917",
+    "year": 2019,
+    "status": "watchlist",
+    "genres": [
+      "War",
+      "Drama",
+      "Action"
+    ],
+    "tmdbId": 530915,
+    "note": "",
+    "poster": "/iZf0KyrE25z1sage4SYFLCCrMi9.jpg"
+  },
+  {
+    "id": "2001-a-space-odyssey-1968",
+    "title": "2001: A Space Odyssey",
+    "year": 1968,
+    "status": "watchlist",
+    "genres": [
+      "Science Fiction",
+      "Mystery",
+      "Adventure"
+    ],
+    "tmdbId": 62,
+    "note": "",
+    "poster": "/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg"
+  },
+  {
+    "id": "aliens-1986",
+    "title": "Aliens",
+    "year": 1986,
+    "status": "watched",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "tmdbId": 679,
+    "note": "Cameron turned a horror movie into a war movie. \"Get away from her, you b*tch.\"",
+    "poster": "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+    "tier": "S",
+    "rank": 9
+  },
+  {
+    "id": "ex-machina-2014",
+    "title": "Ex Machina",
+    "year": 2014,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "Science Fiction"
+    ],
+    "tmdbId": 264660,
+    "note": "",
+    "poster": "/dmJW8IAKHKxFNiUnoDR7JfsK7Rp.jpg"
+  },
+  {
+    "id": "annihilation-2018",
+    "title": "Annihilation",
+    "year": 2018,
+    "status": "watchlist",
+    "genres": [
+      "Science Fiction",
+      "Horror",
+      "Mystery"
+    ],
+    "tmdbId": 300668,
+    "note": "",
+    "poster": "/4YRplSk6BhH6PRuE9gfyw9byUJ6.jpg"
+  },
+  {
+    "id": "the-thing-1982",
+    "title": "The Thing",
+    "year": 1982,
+    "status": "watchlist",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "tmdbId": 1091,
+    "note": "",
+    "poster": "/tzGY49kseSE9QAKk47uuDGwnSCu.jpg"
+  },
+  {
+    "id": "i-saw-the-devil-2010",
+    "title": "I Saw the Devil",
+    "year": 2010,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Crime",
+      "Horror"
+    ],
+    "tmdbId": 49797,
+    "note": "",
+    "poster": "/zp5NrmYp80axIGiEiYPmm1CW6uH.jpg"
+  },
+  {
+    "id": "memories-of-murder-2003",
+    "title": "Memories of Murder",
+    "year": 2003,
+    "status": "watchlist",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "tmdbId": 11423,
+    "note": "",
+    "poster": "/jcgUjx1QcupGzjntTVlnQ15lHqy.jpg",
+    "queue": 3
+  },
+  {
+    "id": "spirited-away-2001",
+    "title": "Spirited Away",
+    "year": 2001,
+    "status": "watchlist",
+    "genres": [
+      "Animation",
+      "Family",
+      "Fantasy"
+    ],
+    "tmdbId": 129,
+    "note": "",
+    "poster": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg"
+  },
+  {
+    "id": "akira-1988",
+    "title": "Akira",
+    "year": 1988,
+    "status": "watchlist",
+    "genres": [
+      "Animation",
+      "Science Fiction",
+      "Action"
+    ],
+    "tmdbId": 149,
+    "note": "",
+    "poster": "/neZ0ykEsPqxamsX6o5QNUFILQrz.jpg"
+  },
+  {
+    "id": "perfect-blue-1997",
+    "title": "Perfect Blue",
+    "year": 1997,
+    "status": "watchlist",
+    "genres": [
+      "Animation",
+      "Mystery",
+      "Thriller"
+    ],
+    "tmdbId": 10494,
+    "note": "",
+    "poster": "/6WTiOCfDPP8XV4jqfloiVWf7KHq.jpg"
+  },
+  {
+    "id": "whiplash-2014",
+    "title": "Whiplash",
+    "year": 2014,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "tmdbId": 244786,
+    "note": "",
+    "poster": "/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+    "queue": 2
+  },
+  {
+    "id": "there-will-be-blood-2007",
+    "title": "There Will Be Blood",
+    "year": 2007,
+    "status": "watchlist",
+    "genres": [
+      "Drama"
+    ],
+    "tmdbId": 7345,
+    "note": "",
+    "poster": "/fa0RDkAlCec0STeMNAhPaF89q6U.jpg",
+    "queue": 7
+  },
+  {
+    "id": "city-of-god-2002",
+    "title": "City of God",
+    "year": 2002,
+    "status": "watchlist",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "tmdbId": 598,
+    "note": "",
+    "poster": "/k7eYdWvhYQyRQoU2TB2A2Xu2TfD.jpg"
+  },
+  {
+    "id": "eternal-sunshine-of-the-spotless-mind-2004",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "status": "watchlist",
+    "genres": [
+      "Science Fiction",
+      "Drama",
+      "Romance"
+    ],
+    "tmdbId": 38,
+    "note": "",
+    "poster": "/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg"
+  },
+  {
+    "id": "sicario-2015",
+    "title": "Sicario",
+    "year": 2015,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "tmdbId": 273481,
+    "note": "",
+    "poster": "/lz8vNyXeidqqOdJW9ZjnDAMb5Vr.jpg",
+    "rank": 9
+  },
+  {
+    "id": "edge-of-tomorrow-2014",
+    "title": "Edge of Tomorrow",
+    "year": 2014,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 137113,
+    "note": "",
+    "poster": "/nBM9MMa2WCwvMG4IJ3eiGUdbPe6.jpg",
+    "rank": 12
+  },
+  {
+    "id": "the-raid-2-2014",
+    "title": "The Raid 2",
+    "year": 2014,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 180299,
+    "note": "",
+    "poster": "/mlGuKlIDLdPhYjz1QBXi0FmyYik.jpg",
+    "rank": 13
+  },
+  {
+    "id": "mission-impossible-fallout-2018",
+    "title": "Mission: Impossible - Fallout",
+    "year": 2018,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "tmdbId": 353081,
+    "note": "",
+    "poster": "/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg",
+    "rank": 2
+  },
+  {
+    "id": "knives-out-2019",
+    "title": "Knives Out",
+    "year": 2019,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Mystery"
+    ],
+    "tmdbId": 546554,
+    "note": "",
+    "poster": "/pThyQovXQrw2m0s9x82twj48Jq4.jpg",
+    "rank": 17
+  },
+  {
+    "id": "gravity-2013",
+    "title": "Gravity",
+    "year": 2013,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Science Fiction",
+      "Thriller",
+      "Drama"
+    ],
+    "tmdbId": 49047,
+    "note": "",
+    "poster": "/kZ2nZw8D681aphje8NJi8EfbL1U.jpg",
+    "rank": 24
+  },
+  {
+    "id": "saving-private-ryan-1998",
+    "title": "Saving Private Ryan",
+    "year": 1998,
+    "status": "watched",
+    "tier": "SS",
+    "genres": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "tmdbId": 857,
+    "note": "",
+    "poster": "/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg",
+    "rank": 10
+  },
+  {
+    "id": "kingdom-of-heaven-2005",
+    "title": "Kingdom of Heaven",
+    "year": 2005,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "tmdbId": 1495,
+    "note": "",
+    "poster": "/2NaFdWy9hkM35vZB1hkqsnTcms8.jpg",
+    "rank": 45
+  },
+  {
+    "id": "black-hawk-down-2001",
+    "title": "Black Hawk Down",
+    "year": 2001,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "War",
+      "Drama",
+      "Action"
+    ],
+    "tmdbId": 855,
+    "note": "",
+    "poster": "/7fU5dSqKRL4XHeEUz62rCKBfYok.jpg",
+    "rank": 44
+  },
+  {
+    "id": "gone-girl-2014",
+    "title": "Gone Girl",
+    "year": 2014,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Mystery",
+      "Thriller",
+      "Drama"
+    ],
+    "tmdbId": 210577,
+    "note": "",
+    "poster": "/ts996lKsxvjkO2yiYG0ht4qAicO.jpg",
+    "rank": 18
+  },
+  {
+    "id": "the-prestige-2006",
+    "title": "The Prestige",
+    "year": 2006,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "tmdbId": 1124,
+    "note": "",
+    "poster": "/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+    "rank": 4
+  },
+  {
+    "id": "casino-royale-2006",
+    "title": "Casino Royale",
+    "year": 2006,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 36557,
+    "note": "",
+    "poster": "/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg",
+    "rank": 6
+  },
+  {
+    "id": "the-bourne-ultimatum-2007",
+    "title": "The Bourne Ultimatum",
+    "year": 2007,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "tmdbId": 2503,
+    "note": "",
+    "poster": "/15rMz5MRXFp7CP4VxhjYw4y0FUn.jpg",
+    "rank": 20
+  },
+  {
+    "id": "rrr-2022",
+    "title": "RRR",
+    "year": 2022,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "tmdbId": 579974,
+    "note": "",
+    "poster": "/wE0I6efAW4cDDmZQWtwZMOW44EJ.jpg",
+    "rank": 11
+  },
+  {
+    "id": "hereditary-2018",
+    "title": "Hereditary",
+    "year": 2018,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery"
+    ],
+    "tmdbId": 493922,
+    "note": "",
+    "poster": "/4GFPuL14eXi66V96xBWY73Y9PfR.jpg",
+    "rank": 18
+  },
+  {
+    "id": "the-social-network-2010",
+    "title": "The Social Network",
+    "year": 2010,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Drama"
+    ],
+    "tmdbId": 37799,
+    "note": "",
+    "poster": "/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg",
+    "rank": 8
+  },
+  {
+    "id": "children-of-men-2006",
+    "title": "Children of Men",
+    "year": 2006,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "tmdbId": 9693,
+    "note": "",
+    "poster": "/k9IAS4TehZFcKi4HVByxZNPfqex.jpg",
+    "queue": 4
+  },
+  {
+    "id": "moon-2009",
+    "title": "Moon",
+    "year": 2009,
+    "status": "watchlist",
+    "genres": [
+      "Science Fiction",
+      "Drama",
+      "Mystery"
+    ],
+    "tmdbId": 17431,
+    "note": "",
+    "poster": "/35IU0Mq0zFsN1mYwDGts5mKc77n.jpg"
+  },
+  {
+    "id": "district-9-2009",
+    "title": "District 9",
+    "year": 2009,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "tmdbId": 17654,
+    "note": "",
+    "poster": "/tuGlQkqLxnodDSk6mp5c2wvxUEd.jpg"
+  },
+  {
+    "id": "minority-report-2002",
+    "title": "Minority Report",
+    "year": 2002,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "tmdbId": 180,
+    "note": "",
+    "poster": "/qtgFcnwh9dAFLocsDk2ySDVS8UF.jpg"
+  },
+  {
+    "id": "ghost-in-the-shell-1995",
+    "title": "Ghost in the Shell",
+    "year": 1995,
+    "status": "watchlist",
+    "genres": [
+      "Animation",
+      "Science Fiction",
+      "Action"
+    ],
+    "tmdbId": 9323,
+    "note": "",
+    "poster": "/9gC88zYUBARRSThcG93MvW14sqx.jpg"
+  },
+  {
+    "id": "the-terminator-1984",
+    "title": "The Terminator",
+    "year": 1984,
+    "status": "watched",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "tmdbId": 218,
+    "note": "Cheap, mean and scary. Skynet starts here.",
+    "poster": "/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+    "tier": "A",
+    "rank": 14
+  },
+  {
+    "id": "hacksaw-ridge-2016",
+    "title": "Hacksaw Ridge",
+    "year": 2016,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "tmdbId": 324786,
+    "note": "",
+    "poster": "/fnOMP6mjmOmZwmlC1n0K7ivrzt1.jpg"
+  },
+  {
+    "id": "braveheart-1995",
+    "title": "Braveheart",
+    "year": 1995,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Drama",
+      "History"
+    ],
+    "tmdbId": 197,
+    "note": "",
+    "poster": "/or1gBugydmjToAEq7OZY0owwFk.jpg"
+  },
+  {
+    "id": "l-on-the-professional-1994",
+    "title": "Léon: The Professional",
+    "year": 1994,
+    "status": "watchlist",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Action"
+    ],
+    "tmdbId": 101,
+    "note": "",
+    "poster": "/bxB2q91nKYp8JNzqE7t7TWBVupB.jpg"
+  },
+  {
+    "id": "collateral-2004",
+    "title": "Collateral",
+    "year": 2004,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "tmdbId": 1538,
+    "note": "",
+    "poster": "/nV5316WUsVij8sVXLCF1g7TFitg.jpg"
+  },
+  {
+    "id": "drive-2011",
+    "title": "Drive",
+    "year": 2011,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "Action",
+      "Crime"
+    ],
+    "tmdbId": 64690,
+    "note": "",
+    "poster": "/602vevIURmpDfzbnv5Ubi6wIkQm.jpg"
+  },
+  {
+    "id": "nightcrawler-2014",
+    "title": "Nightcrawler",
+    "year": 2014,
+    "status": "watchlist",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "tmdbId": 242582,
+    "note": "",
+    "poster": "/j9HrX8f7GbZQm1BrBiR40uFQZSb.jpg"
+  },
+  {
+    "id": "the-usual-suspects-1995",
+    "title": "The Usual Suspects",
+    "year": 1995,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 629,
+    "note": "",
+    "poster": "/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg"
+  },
+  {
+    "id": "infernal-affairs-2002",
+    "title": "Infernal Affairs",
+    "year": 2002,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Crime",
+      "Mystery"
+    ],
+    "tmdbId": 10775,
+    "note": "",
+    "poster": "/gix9thDBXfjJ8M7rYbihqbQGBcP.jpg"
+  },
+  {
+    "id": "mad-max-2-the-road-warrior-1981",
+    "title": "Mad Max 2: The Road Warrior",
+    "year": 1981,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 8810,
+    "note": "",
+    "poster": "/l1KVEhkGDpWRzQ0VqIhZqDDuOim.jpg"
+  },
+  {
+    "id": "kill-bill-vol-1-2003",
+    "title": "Kill Bill: Vol. 1",
+    "year": 2003,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 24,
+    "note": "",
+    "poster": "/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg"
+  },
+  {
+    "id": "the-shining-1980",
+    "title": "The Shining",
+    "year": 1980,
+    "status": "watchlist",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "tmdbId": 694,
+    "note": "",
+    "poster": "/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg"
+  },
+  {
+    "id": "princess-mononoke-1997",
+    "title": "Princess Mononoke",
+    "year": 1997,
+    "status": "watchlist",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Animation"
+    ],
+    "tmdbId": 128,
+    "note": "",
+    "poster": "/cMYCDADoLKLbB83g4WnJegaZimC.jpg"
+  },
+  {
+    "id": "hot-fuzz-2007",
+    "title": "Hot Fuzz",
+    "year": 2007,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Mystery"
+    ],
+    "tmdbId": 4638,
+    "note": "",
+    "poster": "/zPib4ukTSdXvHP9pxGkFCe34f3y.jpg"
+  },
+  {
+    "id": "independence-day-1996",
+    "title": "Independence Day",
+    "year": 1996,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 602,
+    "note": "",
+    "poster": "/p0BPQGSPoSa8Ml0DAf2mB2kCU0R.jpg"
+  },
+  {
+    "id": "star-wars-1977",
+    "title": "Star Wars",
+    "year": 1977,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 11,
+    "note": "",
+    "poster": "/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
+    "rank": 34
+  },
+  {
+    "id": "jurassic-park-1993",
+    "title": "Jurassic Park",
+    "year": 1993,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 329,
+    "note": "",
+    "poster": "/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg",
+    "rank": 15
+  },
+  {
+    "id": "con-air-1997",
+    "title": "Con Air",
+    "year": 1997,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 1701,
+    "note": "",
+    "poster": "/kOKjgrEzGOP92rVQ6srA9jtp60l.jpg"
+  },
+  {
+    "id": "raiders-of-the-lost-ark-1981",
+    "title": "Raiders of the Lost Ark",
+    "year": 1981,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "tmdbId": 85,
+    "note": "",
+    "poster": "/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
+    "rank": 14
+  },
+  {
+    "id": "speed-1994",
+    "title": "Speed",
+    "year": 1994,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime"
+    ],
+    "tmdbId": 1637,
+    "note": "",
+    "poster": "/82PkCE4R95KhHICUDF7G4Ly2z3l.jpg",
+    "rank": 48
+  },
+  {
+    "id": "predator-1987",
+    "title": "Predator",
+    "year": 1987,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Horror"
+    ],
+    "tmdbId": 106,
+    "note": "",
+    "poster": "/k3mW4qfJo6SKqe6laRyNGnbB9n5.jpg",
+    "rank": 24
+  },
+  {
+    "id": "mission-impossible-1996",
+    "title": "Mission: Impossible",
+    "year": 1996,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 954,
+    "note": "",
+    "poster": "/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg",
+    "rank": 52
+  },
+  {
+    "id": "pulp-fiction-1994",
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "status": "watched",
+    "tier": "SS",
+    "genres": [
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 680,
+    "note": "",
+    "poster": "/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+    "rank": 5
+  },
+  {
+    "id": "troy-2004",
+    "title": "Troy",
+    "year": 2004,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "War"
+    ],
+    "tmdbId": 652,
+    "note": "",
+    "poster": "/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg"
+  },
+  {
+    "id": "i-robot-2004",
+    "title": "I, Robot",
+    "year": 2004,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 2048,
+    "note": "",
+    "poster": "/efwv6F2lGaghjPpBRSINHtoEiZB.jpg",
+    "rank": 122
+  },
+  {
+    "id": "batman-begins-2005",
+    "title": "Batman Begins",
+    "year": 2005,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "tmdbId": 272,
+    "note": "",
+    "poster": "/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
+    "rank": 29
+  },
+  {
+    "id": "van-helsing-2004",
+    "title": "Van Helsing",
+    "year": 2004,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 7131,
+    "note": "",
+    "poster": "/gsFun8nATm52aGHeT8ueAel98nE.jpg"
+  },
+  {
+    "id": "spider-man-2-2004",
+    "title": "Spider-Man 2",
+    "year": 2004,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 558,
+    "note": "",
+    "poster": "/aGuvNAaaZuWXYQQ6N2v7DeuP6mB.jpg",
+    "rank": 60
+  },
+  {
+    "id": "transformers-2007",
+    "title": "Transformers",
+    "year": 2007,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "tmdbId": 1858,
+    "note": "",
+    "poster": "/lkZ9gqCEjzX85lKR6Jjd1uGAXNp.jpg",
+    "rank": 50
+  },
+  {
+    "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003",
+    "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "year": 2003,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "tmdbId": 22,
+    "note": "",
+    "poster": "/poHwCZeWzJCShH7tOjg8RIoyjcw.jpg",
+    "rank": 57
+  },
+  {
+    "id": "ip-man-2008",
+    "title": "Ip Man",
+    "year": 2008,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Drama",
+      "History"
+    ],
+    "tmdbId": 14756,
+    "note": "",
+    "poster": "/9bUIrDKnesNbBL1nAl1nt7gtocE.jpg",
+    "rank": 42
+  },
+  {
+    "id": "the-mummy-1999",
+    "title": "The Mummy",
+    "year": 1999,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "tmdbId": 564,
+    "note": "",
+    "poster": "/yhIsVvcUm7QxzLfT6HW2wLf5ajY.jpg",
+    "rank": 53
+  },
+  {
+    "id": "terminator-3-rise-of-the-machines-2003",
+    "title": "Terminator 3: Rise of the Machines",
+    "year": 2003,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "tmdbId": 296,
+    "note": "",
+    "poster": "/vvevzdYIrk2636maNW4qeWmlPFG.jpg"
+  },
+  {
+    "id": "the-bourne-identity-2002",
+    "title": "The Bourne Identity",
+    "year": 2002,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "tmdbId": 2501,
+    "note": "",
+    "poster": "/aP8swke3gmowbkfZ6lmNidu0y9p.jpg",
+    "rank": 82
+  },
+  {
+    "id": "armageddon-1998",
+    "title": "Armageddon",
+    "year": 1998,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "tmdbId": 95,
+    "note": "",
+    "poster": "/eTM3qtGhDU8cvjpoa6KEt5E2auU.jpg"
+  },
+  {
+    "id": "the-empire-strikes-back-1980",
+    "title": "The Empire Strikes Back",
+    "year": 1980,
+    "status": "watched",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 1891,
+    "note": "\"I am your father.\" Best Star Wars, no argument.",
+    "poster": "/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg",
+    "tier": "S",
+    "rank": 13
+  },
+  {
+    "id": "the-rock-1996",
+    "title": "The Rock",
+    "year": 1996,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "tmdbId": 9802,
+    "note": "",
+    "poster": "/eBcoxveWzzXQrCrwWMGAROcqgpP.jpg"
+  },
+  {
+    "id": "face-off-1997",
+    "title": "Face/Off",
+    "year": 1997,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Crime",
+      "Science Fiction"
+    ],
+    "tmdbId": 754,
+    "note": "",
+    "poster": "/69Xzn8UdPbVnmqSChKz2RTpoNfB.jpg"
+  },
+  {
+    "id": "back-to-the-future-1985",
+    "title": "Back to the Future",
+    "year": 1985,
+    "status": "watchlist",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Science Fiction"
+    ],
+    "tmdbId": 105,
+    "note": "",
+    "poster": "/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg"
+  },
+  {
+    "id": "full-metal-jacket-1987",
+    "title": "Full Metal Jacket",
+    "year": 1987,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "tmdbId": 600,
+    "note": "",
+    "poster": "/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg"
+  },
+  {
+    "id": "crouching-tiger-hidden-dragon-2000",
+    "title": "Crouching Tiger, Hidden Dragon",
+    "year": 2000,
+    "status": "watchlist",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 146,
+    "note": "",
+    "poster": "/iNDVBFNz4XyYzM9Lwip6atSTFqf.jpg"
+  },
+  {
+    "id": "jaws-1975",
+    "title": "Jaws",
+    "year": 1975,
+    "status": "watchlist",
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Adventure"
+    ],
+    "tmdbId": 578,
+    "note": "",
+    "poster": "/lxM6kqilAdpdhqUl2biYp5frUxE.jpg"
+  },
+  {
+    "id": "platoon-1986",
+    "title": "Platoon",
+    "year": 1986,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "tmdbId": 792,
+    "note": "",
+    "poster": "/m3mmFkPQKvPZq5exmh0bDuXlD9T.jpg"
+  },
+  {
+    "id": "hero-2002",
+    "title": "Hero",
+    "year": 2002,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Adventure",
+      "History"
+    ],
+    "tmdbId": 79,
+    "note": "",
+    "poster": "/1NBtOH3KPU9UUp1vzVHJ8qzdW88.jpg"
+  },
+  {
+    "id": "oppenheimer-2023",
+    "title": "Oppenheimer",
+    "year": 2023,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "tmdbId": 872585,
+    "note": "",
+    "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+    "rank": 39
+  },
+  {
+    "id": "john-wick-2014",
+    "title": "John Wick",
+    "year": 2014,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 245891,
+    "note": "",
+    "poster": "/wXqWR7dHncNRbxoEGybEy7QTe9h.jpg",
+    "rank": 25
+  },
+  {
+    "id": "logan-2017",
+    "title": "Logan",
+    "year": 2017,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Drama",
+      "Science Fiction"
+    ],
+    "tmdbId": 263115,
+    "note": "",
+    "poster": "/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg",
+    "rank": 32
+  },
+  {
+    "id": "dredd-2012",
+    "title": "Dredd",
+    "year": 2012,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Crime",
+      "Science Fiction"
+    ],
+    "tmdbId": 49049,
+    "note": "",
+    "poster": "/wLx65gtGVnUFCxceHWGszcruCZj.jpg",
+    "rank": 64
+  },
+  {
+    "id": "train-to-busan-2016",
+    "title": "Train to Busan",
+    "year": 2016,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Action"
+    ],
+    "tmdbId": 396535,
+    "note": "",
+    "poster": "/vNVFt6dtcqnI7hqa6LFBUibuFiw.jpg",
+    "rank": 20
+  },
+  {
+    "id": "tenet-2020",
+    "title": "Tenet",
+    "year": 2020,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "tmdbId": 577922,
+    "note": "",
+    "poster": "/rrKH3VhHssGTCfPuaEQkxvEoElv.jpg",
+    "rank": 66
+  },
+  {
+    "id": "oblivion-2013",
+    "title": "Oblivion",
+    "year": 2013,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "tmdbId": 75612,
+    "note": "",
+    "poster": "/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg"
+  },
+  {
+    "id": "lucy-2014",
+    "title": "Lucy",
+    "year": 2014,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 240832,
+    "note": "",
+    "poster": "/kRbpUTRNm6QbLQFPFWUcNC4czEm.jpg"
+  },
+  {
+    "id": "jupiter-ascending-2015",
+    "title": "Jupiter Ascending",
+    "year": 2015,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Science Fiction",
+      "Fantasy",
+      "Action"
+    ],
+    "tmdbId": 76757,
+    "note": "",
+    "poster": "/xzQ25m9vrdyvpLX74T3B3KB40Ou.jpg"
+  },
+  {
+    "id": "gods-of-egypt-2016",
+    "title": "Gods of Egypt",
+    "year": 2016,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 205584,
+    "note": "",
+    "poster": "/hzH7fwaTyQNITLo40Hu3R7cVMqv.jpg"
+  },
+  {
+    "id": "warcraft-2016",
+    "title": "Warcraft",
+    "year": 2016,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 68735,
+    "note": "",
+    "poster": "/eGi5aoxaZveqNLtE7BZJCuWwR3G.jpg"
+  },
+  {
+    "id": "battle-los-angeles-2011",
+    "title": "Battle: Los Angeles",
+    "year": 2011,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "War"
+    ],
+    "tmdbId": 44943,
+    "note": "",
+    "poster": "/jloyGeVYZSxM9zsLFvVOWuj2ey4.jpg"
+  },
+  {
+    "id": "underworld-2003",
+    "title": "Underworld",
+    "year": 2003,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Fantasy",
+      "Action",
+      "Horror"
+    ],
+    "tmdbId": 277,
+    "note": "",
+    "poster": "/zsnQ41UZ3jo1wEeemF0eA9cAIU0.jpg"
+  },
+  {
+    "id": "pacific-rim-uprising-2018",
+    "title": "Pacific Rim Uprising",
+    "year": 2018,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "tmdbId": 268896,
+    "note": "",
+    "poster": "/nFWhttU8PM50t25NPdy7PE7rv3G.jpg"
+  },
+  {
+    "id": "terminator-genisys-2015",
+    "title": "Terminator Genisys",
+    "year": 2015,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 87101,
+    "note": "",
+    "poster": "/oZRVDpNtmHk8M1VYy1aeOWUXgbC.jpg"
+  },
+  {
+    "id": "fast-five-2011",
+    "title": "Fast Five",
+    "year": 2011,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 51497,
+    "note": "",
+    "poster": "/gEfQjjQwY7fh5bI4GlG0RrBu7Pz.jpg",
+    "rank": 125
+  },
+  {
+    "id": "total-recall-2012",
+    "title": "Total Recall",
+    "year": 2012,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "tmdbId": 64635,
+    "note": "",
+    "poster": "/hVUxVVzZ0WvvPIpKwsMPMDOQyqi.jpg"
+  },
+  {
+    "id": "hancock-2008",
+    "title": "Hancock",
+    "year": 2008,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "tmdbId": 8960,
+    "note": "",
+    "poster": "/7DyuV2G0hLEqHeueDfOqhZ2DVut.jpg"
+  },
+  {
+    "id": "john-carter-2012",
+    "title": "John Carter",
+    "year": 2012,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 49529,
+    "note": "",
+    "poster": "/lCxz1Yus07QCQQCb6I0Dr3Lmqpx.jpg"
+  },
+  {
+    "id": "upgrade-2018",
+    "title": "Upgrade",
+    "year": 2018,
+    "status": "watchlist",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 500664,
+    "note": "",
+    "poster": "/woLGROUdPWdBnLVFKYdGD3kFkPY.jpg"
+  },
+  {
+    "id": "the-revenant-2015",
+    "title": "The Revenant",
+    "year": 2015,
+    "status": "watchlist",
+    "genres": [
+      "Western",
+      "Drama",
+      "Adventure"
+    ],
+    "tmdbId": 281957,
+    "note": "",
+    "poster": "/ji3ecJphATlVgWNY0B0RVXZizdf.jpg"
+  },
+  {
+    "id": "hell-or-high-water-2016",
+    "title": "Hell or High Water",
+    "year": 2016,
+    "status": "watchlist",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "tmdbId": 338766,
+    "note": "",
+    "poster": "/ljRRxqy2aXIkIBXLmOVifcOR021.jpg"
+  },
+  {
+    "id": "nope-2022",
+    "title": "Nope",
+    "year": 2022,
+    "status": "watchlist",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "tmdbId": 762504,
+    "note": "",
+    "poster": "/AcKVlWaNVVVFQwro3nLXqPljcYA.jpg"
+  },
+  {
+    "id": "everything-everywhere-all-at-once-2022",
+    "title": "Everything Everywhere All at Once",
+    "year": 2022,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 545611,
+    "note": "",
+    "poster": "/u68AjlvlutfEIcpmbYpKcdi09ut.jpg"
+  },
+  {
+    "id": "the-northman-2022",
+    "title": "The Northman",
+    "year": 2022,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 639933,
+    "note": "",
+    "poster": "/aSSJMnHknzKjlZ6zybwD7eyJ4Po.jpg"
+  },
+  {
+    "id": "elysium-2013",
+    "title": "Elysium",
+    "year": 2013,
+    "status": "watchlist",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 68724,
+    "note": "",
+    "poster": "/aRjuJuPXHtVs6YegfeeQWXGRs1E.jpg"
+  },
+  {
+    "id": "doom-2005",
+    "title": "Doom",
+    "year": 2005,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Horror"
+    ],
+    "tmdbId": 8814,
+    "note": "",
+    "poster": "/nkzyhae9Eb9Eglbi6T5iEuPD6L.jpg"
+  },
+  {
+    "id": "wanted-2008",
+    "title": "Wanted",
+    "year": 2008,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 8909,
+    "note": "",
+    "poster": "/njy7Pz7ZHZceO7lNfGIHKphY8Hd.jpg"
+  },
+  {
+    "id": "the-boy-and-the-heron-2023",
+    "title": "The Boy and the Heron",
+    "year": 2023,
+    "status": "watchlist",
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Adventure"
+    ],
+    "tmdbId": 508883,
+    "note": "",
+    "poster": "/4GKye5dR4uJyYbcyTveSue1gATD.jpg"
+  },
+  {
+    "id": "weathering-with-you-2019",
+    "title": "Weathering with You",
+    "year": 2019,
+    "status": "watchlist",
+    "genres": [
+      "Animation",
+      "Romance",
+      "Fantasy"
+    ],
+    "tmdbId": 568160,
+    "note": "",
+    "poster": "/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg"
+  },
+  {
+    "id": "batman-v-superman-dawn-of-justice-2016",
+    "title": "Batman v Superman: Dawn of Justice",
+    "year": 2016,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 209112,
+    "note": "",
+    "poster": "/5UsK3grJvtQrtzEgqNlDljJW96w.jpg"
+  },
+  {
+    "id": "sucker-punch-2011",
+    "title": "Sucker Punch",
+    "year": 2011,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Thriller"
+    ],
+    "tmdbId": 23629,
+    "note": "",
+    "poster": "/jtaUDnvIiHUd2ranDcjB5AbPx6o.jpg",
+    "rank": 115
+  },
+  {
+    "id": "the-dark-knight-rises-2012",
+    "title": "The Dark Knight Rises",
+    "year": 2012,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "tmdbId": 49026,
+    "note": "",
+    "poster": "/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
+    "rank": 29
+  },
+  {
+    "id": "avengers-infinity-war-2018",
+    "title": "Avengers: Infinity War",
+    "year": 2018,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 299536,
+    "note": "",
+    "poster": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+    "rank": 26
+  },
+  {
+    "id": "the-martian-2015",
+    "title": "The Martian",
+    "year": 2015,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Drama",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 286217,
+    "note": "",
+    "poster": "/5BHuvQ6p9kfc091Z8RiFNhCwL4b.jpg",
+    "rank": 19
+  },
+  {
+    "id": "prometheus-2012",
+    "title": "Prometheus",
+    "year": 2012,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Mystery"
+    ],
+    "tmdbId": 70981,
+    "note": "",
+    "poster": "/twTmUKjBBOs9y9ifsKpWbcGOQIz.jpg"
+  },
+  {
+    "id": "snowpiercer-2013",
+    "title": "Snowpiercer",
+    "year": 2013,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "tmdbId": 110415,
+    "note": "",
+    "poster": "/kw6YQudA0TMcNmGUGy5XIw7zbnV.jpg",
+    "rank": 31
+  },
+  {
+    "id": "looper-2012",
+    "title": "Looper",
+    "year": 2012,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "tmdbId": 59967,
+    "note": "",
+    "poster": "/sNjL6SqErDBE8OUZlrDLkexfsCj.jpg",
+    "rank": 28
+  },
+  {
+    "id": "godzilla-minus-one-2023",
+    "title": "Godzilla Minus One",
+    "year": 2023,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 940721,
+    "note": "",
+    "poster": "/2E2WTX0TJEflAged6kzErwqX1kt.jpg",
+    "rank": 17
+  },
+  {
+    "id": "fury-2014",
+    "title": "Fury",
+    "year": 2014,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "War",
+      "Drama",
+      "Action"
+    ],
+    "tmdbId": 228150,
+    "note": "",
+    "poster": "/pfte7wdMobMF4CVHuOxyu6oqeeA.jpg",
+    "rank": 27
+  },
+  {
+    "id": "a-quiet-place-2018",
+    "title": "A Quiet Place",
+    "year": 2018,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Horror",
+      "Drama",
+      "Science Fiction"
+    ],
+    "tmdbId": 447332,
+    "note": "",
+    "poster": "/nAU74GmpUk7t5iklEp3bufwDq4n.jpg",
+    "rank": 30
+  },
+  {
+    "id": "kgf-chapter-2-2022",
+    "title": "KGF: Chapter 2",
+    "year": 2022,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "tmdbId": 587412,
+    "note": "",
+    "poster": "/khNVygolU0TxLIDWff5tQlAhZ23.jpg",
+    "rank": 13
+  },
+  {
+    "id": "baahubali-2-the-conclusion-2017",
+    "title": "Baahubali 2: The Conclusion",
+    "year": 2017,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 350312,
+    "note": "",
+    "poster": "/21sC2assImQIYCEDA84Qh9d1RsK.jpg",
+    "rank": 40
+  },
+  {
+    "id": "vikram-2022",
+    "title": "Vikram",
+    "year": 2022,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 743563,
+    "note": "",
+    "poster": "/774UV1aCURb4s4JfEFg3IEMu5Zj.jpg",
+    "rank": 41
+  },
+  {
+    "id": "kung-fu-panda-2008",
+    "title": "Kung Fu Panda",
+    "year": 2008,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Animation",
+      "Family",
+      "Action"
+    ],
+    "tmdbId": 9502,
+    "note": "",
+    "poster": "/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+    "rank": 15
+  },
+  {
+    "id": "the-girl-with-the-dragon-tattoo-2011",
+    "title": "The Girl with the Dragon Tattoo",
+    "year": 2011,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Mystery",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 65754,
+    "note": "",
+    "poster": "/8bokS83zGdhaXgN9tjidUKmAftW.jpg",
+    "rank": 30
+  },
+  {
+    "id": "the-man-from-u-n-c-l-e-2015",
+    "title": "The Man from U.N.C.L.E.",
+    "year": 2015,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "tmdbId": 203801,
+    "note": "",
+    "poster": "/y5yZaForGSJbPD66Cvq9AT5WMAD.jpg"
+  },
+  {
+    "id": "cowboys-aliens-2011",
+    "title": "Cowboys & Aliens",
+    "year": 2011,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Science Fiction",
+      "Western",
+      "Action"
+    ],
+    "tmdbId": 49849,
+    "note": "",
+    "poster": "/9uZsGCP4rvOHVGCpMpYq5gNCuNI.jpg"
+  },
+  {
+    "id": "watchmen-2009",
+    "title": "Watchmen",
+    "year": 2009,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "tmdbId": 13183,
+    "note": "",
+    "poster": "/aVURelN3pM56lFM7Dgfs5TixcIf.jpg"
+  },
+  {
+    "id": "inglourious-basterds-2009",
+    "title": "Inglourious Basterds",
+    "year": 2009,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 16869,
+    "note": "",
+    "poster": "/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg"
+  },
+  {
+    "id": "get-out-2017",
+    "title": "Get Out",
+    "year": 2017,
+    "status": "watchlist",
+    "genres": [
+      "Mystery",
+      "Thriller",
+      "Horror"
+    ],
+    "tmdbId": 419430,
+    "note": "",
+    "poster": "/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg"
+  },
+  {
+    "id": "28-days-later-2002",
+    "title": "28 Days Later",
+    "year": 2002,
+    "status": "watchlist",
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "tmdbId": 170,
+    "note": "",
+    "poster": "/sQckQRt17VaWbo39GIu0TMOiszq.jpg"
+  },
+  {
+    "id": "barbarian-2022",
+    "title": "Barbarian",
+    "year": 2022,
+    "status": "watchlist",
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Mystery"
+    ],
+    "tmdbId": 913290,
+    "note": "",
+    "poster": "/idT5mnqPcJgSkvpDX7pJffBzdVH.jpg"
+  },
+  {
+    "id": "the-hangover-2009",
+    "title": "The Hangover",
+    "year": 2009,
+    "status": "watchlist",
+    "genres": [
+      "Comedy"
+    ],
+    "tmdbId": 18785,
+    "note": "",
+    "poster": "/A0uS9rHR56FeBtpjVki16M5xxSW.jpg"
+  },
+  {
+    "id": "superbad-2007",
+    "title": "Superbad",
+    "year": 2007,
+    "status": "watchlist",
+    "genres": [
+      "Comedy"
+    ],
+    "tmdbId": 8363,
+    "note": "",
+    "poster": "/ek8e8txUyUwd2BNqj6lFEerJfbq.jpg"
+  },
+  {
+    "id": "la-la-land-2016",
+    "title": "La La Land",
+    "year": 2016,
+    "status": "watchlist",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "tmdbId": 313369,
+    "note": "",
+    "poster": "/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg"
+  },
+  {
+    "id": "am-lie-2001",
+    "title": "Amélie",
+    "year": 2001,
+    "status": "watchlist",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "tmdbId": 194,
+    "note": "",
+    "poster": "/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg"
+  },
+  {
+    "id": "inside-out-2015",
+    "title": "Inside Out",
+    "year": 2015,
+    "status": "watchlist",
+    "genres": [
+      "Animation",
+      "Family",
+      "Comedy"
+    ],
+    "tmdbId": 150540,
+    "note": "",
+    "poster": "/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg"
+  },
+  {
+    "id": "enemy-2014",
+    "title": "Enemy",
+    "year": 2014,
+    "status": "watchlist",
+    "genres": [
+      "Thriller",
+      "Mystery"
+    ],
+    "tmdbId": 181886,
+    "note": "",
+    "poster": "/vf40tyDRKZsBmaLsYeopzfFLzLx.jpg"
+  },
+  {
+    "id": "american-gangster-2007",
+    "title": "American Gangster",
+    "year": 2007,
+    "status": "watchlist",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "tmdbId": 4982,
+    "note": "",
+    "poster": "/sX9idXDqRUxE5ffww3n3RV5gL55.jpg"
+  },
+  {
+    "id": "mr-mrs-smith-2005",
+    "title": "Mr. & Mrs. Smith",
+    "year": 2005,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Romance"
+    ],
+    "tmdbId": 787,
+    "note": "",
+    "poster": "/kjD700RtyhveN3ZbOnSvUSne0Qj.jpg"
+  },
+  {
+    "id": "titanic-1997",
+    "title": "Titanic",
+    "year": 1997,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "tmdbId": 597,
+    "note": "",
+    "poster": "/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+    "rank": 24
+  },
+  {
+    "id": "5-centimeters-per-second-2007",
+    "title": "5 Centimeters per Second",
+    "year": 2007,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Romance"
+    ],
+    "tmdbId": 38142,
+    "note": "",
+    "poster": "/dFipUR6W0y3PPkuVS8gjFd929m2.jpg",
+    "rank": 39
+  },
+  {
+    "id": "the-last-samurai-2003",
+    "title": "The Last Samurai",
+    "year": 2003,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Drama",
+      "Action",
+      "War"
+    ],
+    "tmdbId": 616,
+    "note": "",
+    "poster": "/a8jmJPs5eZBARmnuEEvZwbjwyz4.jpg",
+    "rank": 58
+  },
+  {
+    "id": "pearl-harbor-2001",
+    "title": "Pearl Harbor",
+    "year": 2001,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "History",
+      "War",
+      "Romance"
+    ],
+    "tmdbId": 676,
+    "note": "",
+    "poster": "/giWL3kIA5E67VUTWY1PkfHgyZ1B.jpg"
+  },
+  {
+    "id": "pirates-of-the-caribbean-at-world-s-end-2007",
+    "title": "Pirates of the Caribbean: At World's End",
+    "year": 2007,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "tmdbId": 285,
+    "note": "",
+    "poster": "/jGWpG4YhpQwVmjyHEGkxEkeRf0S.jpg"
+  },
+  {
+    "id": "the-truman-show-1998",
+    "title": "The Truman Show",
+    "year": 1998,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tmdbId": 37165,
+    "note": "",
+    "poster": "/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
+    "rank": 33
+  },
+  {
+    "id": "forrest-gump-1994",
+    "title": "Forrest Gump",
+    "year": 1994,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "tmdbId": 13,
+    "note": "",
+    "poster": "/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg",
+    "rank": 5
+  },
+  {
+    "id": "the-lion-king-1994",
+    "title": "The Lion King",
+    "year": 1994,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Animation",
+      "Family",
+      "Drama"
+    ],
+    "tmdbId": 8587,
+    "note": "",
+    "poster": "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+    "rank": 4
+  },
+  {
+    "id": "toy-story-1995",
+    "title": "Toy Story",
+    "year": 1995,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "tmdbId": 862,
+    "note": "",
+    "poster": "/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+    "rank": 3
+  },
+  {
+    "id": "rocky-1976",
+    "title": "Rocky",
+    "year": 1976,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Drama"
+    ],
+    "tmdbId": 1366,
+    "note": "",
+    "poster": "/raayaQ9WTUGolsYHPWc2bGonu58.jpg",
+    "rank": 26
+  },
+  {
+    "id": "joker-2019",
+    "title": "Joker",
+    "year": 2019,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Drama"
+    ],
+    "tmdbId": 475557,
+    "note": "",
+    "poster": "/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+    "rank": 16
+  },
+  {
+    "id": "black-panther-2018",
+    "title": "Black Panther",
+    "year": 2018,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 284054,
+    "note": "",
+    "poster": "/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+    "rank": 21
+  },
+  {
+    "id": "deadpool-2016",
+    "title": "Deadpool",
+    "year": 2016,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "tmdbId": 293660,
+    "note": "",
+    "poster": "/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+    "rank": 34
+  },
+  {
+    "id": "guardians-of-the-galaxy-2014",
+    "title": "Guardians of the Galaxy",
+    "year": 2014,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "tmdbId": 118340,
+    "note": "",
+    "poster": "/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+    "rank": 22
+  },
+  {
+    "id": "frozen-2013",
+    "title": "Frozen",
+    "year": 2013,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Animation",
+      "Family",
+      "Adventure"
+    ],
+    "tmdbId": 109445,
+    "note": "",
+    "poster": "/itAKcobTYGpYT8Phwjd8c9hleTo.jpg"
+  },
+  {
+    "id": "coco-2017",
+    "title": "Coco",
+    "year": 2017,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Animation",
+      "Family",
+      "Fantasy"
+    ],
+    "tmdbId": 354912,
+    "note": "",
+    "poster": "/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+    "rank": 36
+  },
+  {
+    "id": "up-2009",
+    "title": "Up",
+    "year": 2009,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Adventure"
+    ],
+    "tmdbId": 14160,
+    "note": "",
+    "poster": "/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
+    "rank": 5
+  },
+  {
+    "id": "ratatouille-2007",
+    "title": "Ratatouille",
+    "year": 2007,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Animation",
+      "Family",
+      "Comedy"
+    ],
+    "tmdbId": 2062,
+    "note": "",
+    "poster": "/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg",
+    "rank": 14
+  },
+  {
+    "id": "dangal-2016",
+    "title": "Dangal",
+    "year": 2016,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 360814,
+    "note": "",
+    "poster": "/cJRPOLEexI7qp2DKtFfCh7YaaUG.jpg",
+    "rank": 26
+  },
+  {
+    "id": "slumdog-millionaire-2008",
+    "title": "Slumdog Millionaire",
+    "year": 2008,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "tmdbId": 12405,
+    "note": "",
+    "poster": "/5leCCi7ZF0CawAfM5Qo2ECKPprc.jpg",
+    "rank": 25
+  },
+  {
+    "id": "harry-potter-and-the-philosopher-s-stone-2001",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "year": 2001,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Family"
+    ],
+    "tmdbId": 671,
+    "note": "",
+    "poster": "/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+    "rank": 38
+  },
+  {
+    "id": "harry-potter-and-the-prisoner-of-azkaban-2004",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "year": 2004,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 673,
+    "note": "",
+    "poster": "/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
+    "rank": 37
+  },
+  {
+    "id": "harry-potter-and-the-deathly-hallows-part-2-2011",
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "year": 2011,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 12445,
+    "note": "",
+    "poster": "/c54HpQmuwXjHq2C9wmoACjxoom3.jpg",
+    "rank": 69
+  },
+  {
+    "id": "the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-2005",
+    "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+    "year": 2005,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "tmdbId": 411,
+    "note": "Peak childhood if had u watched it",
+    "poster": "/iREd0rNCjYdf5Ar0vfaW32yrkm.jpg",
+    "rank": 121
+  },
+  {
+    "id": "percy-jackson-the-olympians-the-lightning-thief-2010",
+    "title": "Percy Jackson & the Olympians: The Lightning Thief",
+    "year": 2010,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Family"
+    ],
+    "tmdbId": 32657,
+    "note": "",
+    "poster": "/brzpTyZ5bnM7s53C1KSk1TmrMO6.jpg",
+    "rank": 116
+  },
+  {
+    "id": "dungeons-dragons-honor-among-thieves-2023",
+    "title": "Dungeons & Dragons: Honor Among Thieves",
+    "year": 2023,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Comedy"
+    ],
+    "tmdbId": 493529,
+    "note": "",
+    "poster": "/v7UF7ypAqjsFZFdjksjQ7IUpXdn.jpg",
+    "rank": 45
+  },
+  {
+    "id": "conan-the-barbarian-1982",
+    "title": "Conan the Barbarian",
+    "year": 1982,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "tmdbId": 9387,
+    "note": "",
+    "poster": "/qw2A587Ee61IwcSOLNFRhuOACZZ.jpg"
+  },
+  {
+    "id": "clash-of-the-titans-2010",
+    "title": "Clash of the Titans",
+    "year": 2010,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "tmdbId": 18823,
+    "note": "",
+    "poster": "/6iHYLipwEyZUPNO8MM3l1yHDaFE.jpg"
+  },
+  {
+    "id": "wrath-of-the-titans-2012",
+    "title": "Wrath of the Titans",
+    "year": 2012,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 57165,
+    "note": "",
+    "poster": "/b9n2R3xZWQ8MVZgndQoV34stS0h.jpg"
+  },
+  {
+    "id": "snow-white-and-the-huntsman-2012",
+    "title": "Snow White and the Huntsman",
+    "year": 2012,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "tmdbId": 58595,
+    "note": "",
+    "poster": "/8HUa5kRubYbnAD5UVpnhTGGgMTW.jpg"
+  },
+  {
+    "id": "maleficent-2014",
+    "title": "Maleficent",
+    "year": 2014,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Family"
+    ],
+    "tmdbId": 102651,
+    "note": "",
+    "poster": "/ik8PugpL41s137RAWEGTAWu0dPo.jpg"
+  },
+  {
+    "id": "alice-in-wonderland-2010",
+    "title": "Alice in Wonderland",
+    "year": 2010,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Family",
+      "Fantasy",
+      "Adventure"
+    ],
+    "tmdbId": 12155,
+    "note": "",
+    "poster": "/o0kre9wRCZz3jjSjaru7QU0UtFz.jpg"
+  },
+  {
+    "id": "hellboy-2004",
+    "title": "Hellboy",
+    "year": 2004,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Fantasy",
+      "Action"
+    ],
+    "tmdbId": 1487,
+    "note": "",
+    "poster": "/21hS8mD8uxBVvf8xVYR30LbbmPO.jpg"
+  },
+  {
+    "id": "hellboy-ii-the-golden-army-2008",
+    "title": "Hellboy II: The Golden Army",
+    "year": 2008,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Fantasy",
+      "Action"
+    ],
+    "tmdbId": 11253,
+    "note": "",
+    "poster": "/zO0Wdrxnhx3KoJEvychSmnY3urC.jpg"
+  },
+  {
+    "id": "constantine-2005",
+    "title": "Constantine",
+    "year": 2005,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Fantasy",
+      "Action",
+      "Horror"
+    ],
+    "tmdbId": 561,
+    "note": "",
+    "poster": "/vPYgvd2MwHlxTamAOjwVQp4qs1W.jpg",
+    "rank": 11
+  },
+  {
+    "id": "ghost-rider-2007",
+    "title": "Ghost Rider",
+    "year": 2007,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Fantasy",
+      "Action"
+    ],
+    "tmdbId": 1250,
+    "note": "",
+    "poster": "/4quwR1VwZouD0YF9AaD72kQAjxH.jpg"
+  },
+  {
+    "id": "doctor-strange-2016",
+    "title": "Doctor Strange",
+    "year": 2016,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 284052,
+    "note": "",
+    "poster": "/xf8PbyQcR5ucXErmZNzdKR0s8ya.jpg"
+  },
+  {
+    "id": "thor-2011",
+    "title": "Thor",
+    "year": 2011,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "tmdbId": 10195,
+    "note": "",
+    "poster": "/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg"
+  },
+  {
+    "id": "thor-ragnarok-2017",
+    "title": "Thor: Ragnarok",
+    "year": 2017,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 284053,
+    "note": "",
+    "poster": "/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
+    "rank": 32
+  },
+  {
+    "id": "aquaman-2018",
+    "title": "Aquaman",
+    "year": 2018,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 297802,
+    "note": "",
+    "poster": "/ufl63EFcc5XpByEV2Ecdw6WJZAI.jpg",
+    "rank": 119
+  },
+  {
+    "id": "wonder-woman-2017",
+    "title": "Wonder Woman",
+    "year": 2017,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 297762,
+    "note": "",
+    "poster": "/lTAmu88GzRysbbA85ib2KB1jLGg.jpg",
+    "rank": 120
+  },
+  {
+    "id": "the-exorcist-1973",
+    "title": "The Exorcist",
+    "year": 1973,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Horror"
+    ],
+    "tmdbId": 9552,
+    "note": "",
+    "poster": "/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
+    "rank": 19
+  },
+  {
+    "id": "a-nightmare-on-elm-street-1984",
+    "title": "A Nightmare on Elm Street",
+    "year": 1984,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Horror"
+    ],
+    "tmdbId": 377,
+    "note": "",
+    "poster": "/b9rMHAAKISRmIonaQd9Cccx0S4X.jpg"
+  },
+  {
+    "id": "evil-dead-ii-1987",
+    "title": "Evil Dead II",
+    "year": 1987,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Horror",
+      "Comedy",
+      "Fantasy"
+    ],
+    "tmdbId": 765,
+    "note": "",
+    "poster": "/4zqCKJVHUolGs6C5AZwAZqLWixW.jpg",
+    "rank": 75
+  },
+  {
+    "id": "the-conjuring-2013",
+    "title": "The Conjuring",
+    "year": 2013,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "tmdbId": 138843,
+    "note": "",
+    "poster": "/wVYREutTvI2tmxr6ujrHT704wGF.jpg",
+    "rank": 74
+  },
+  {
+    "id": "insidious-2011",
+    "title": "Insidious",
+    "year": 2011,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "tmdbId": 49018,
+    "note": "",
+    "poster": "/tmlDFIUpGRKiuWm9Ixc6CYDk4y0.jpg"
+  },
+  {
+    "id": "it-2017",
+    "title": "It",
+    "year": 2017,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Horror"
+    ],
+    "tmdbId": 346364,
+    "note": "",
+    "poster": "/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg",
+    "rank": 127
+  },
+  {
+    "id": "smile-2022",
+    "title": "Smile",
+    "year": 2022,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "tmdbId": 882598,
+    "note": "",
+    "poster": "/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg"
+  },
+  {
+    "id": "us-2019",
+    "title": "Us",
+    "year": 2019,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Mystery"
+    ],
+    "tmdbId": 458723,
+    "note": "",
+    "poster": "/ux2dU1jQ2ACIMShzB3yP93Udpzc.jpg",
+    "rank": 73
+  },
+  {
+    "id": "10-cloverfield-lane-2016",
+    "title": "10 Cloverfield Lane",
+    "year": 2016,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Thriller",
+      "Science Fiction",
+      "Horror"
+    ],
+    "tmdbId": 333371,
+    "note": "",
+    "poster": "/q8A39vcBDruhvoDTJd6L8a4lnTi.jpg",
+    "rank": 71
+  },
+  {
+    "id": "world-war-z-2013",
+    "title": "World War Z",
+    "year": 2013,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Horror",
+      "Science Fiction"
+    ],
+    "tmdbId": 72190,
+    "note": "",
+    "poster": "/aCnVdvExw6UWSeQfr0tUH3jr4qG.jpg",
+    "rank": 56
+  },
+  {
+    "id": "i-am-legend-2007",
+    "title": "I Am Legend",
+    "year": 2007,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Science Fiction"
+    ],
+    "tmdbId": 6479,
+    "note": "",
+    "poster": "/fhbiz5BsGUVEZmzPP72SoPlbMz0.jpg",
+    "rank": 118
+  },
+  {
+    "id": "ghostbusters-1984",
+    "title": "Ghostbusters",
+    "year": 1984,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "tmdbId": 620,
+    "note": "",
+    "poster": "/7E8nLijS9AwwUEPu2oFYOVKhdFA.jpg",
+    "rank": 76
+  },
+  {
+    "id": "dumb-and-dumber-1994",
+    "title": "Dumb and Dumber",
+    "year": 1994,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Comedy"
+    ],
+    "tmdbId": 8467,
+    "note": "",
+    "poster": "/4LdpBXiCyGKkR8FGHgjKlphrfUc.jpg"
+  },
+  {
+    "id": "the-mask-1994",
+    "title": "The Mask",
+    "year": 1994,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Fantasy",
+      "Comedy",
+      "Crime"
+    ],
+    "tmdbId": 854,
+    "note": "",
+    "poster": "/jPC2eYub74zwf2tPGVtzSlBW6Oy.jpg",
+    "rank": 77
+  },
+  {
+    "id": "rush-hour-1998",
+    "title": "Rush Hour",
+    "year": 1998,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "tmdbId": 2109,
+    "note": "",
+    "poster": "/3WsLE6FtxEPRa6U9sbY1ckrn39s.jpg",
+    "rank": 53
+  },
+  {
+    "id": "jumanji-welcome-to-the-jungle-2017",
+    "title": "Jumanji: Welcome to the Jungle",
+    "year": 2017,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Comedy"
+    ],
+    "tmdbId": 353486,
+    "note": "",
+    "poster": "/pSgXKPU5h6U89ipF7HBYajvYt7j.jpg",
+    "rank": 54
+  },
+  {
+    "id": "free-guy-2021",
+    "title": "Free Guy",
+    "year": 2021,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Comedy",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 550988,
+    "note": "",
+    "poster": "/dxraF0qPr1OEgJk17ltQTO84kQF.jpg"
+  },
+  {
+    "id": "ted-2012",
+    "title": "Ted",
+    "year": 2012,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "tmdbId": 72105,
+    "note": "",
+    "poster": "/1QVZXQQHCEIj8lyUhdBYd2qOYtq.jpg"
+  },
+  {
+    "id": "munna-bhai-m-b-b-s-2003",
+    "title": "Munna Bhai M.B.B.S.",
+    "year": 2003,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tmdbId": 19625,
+    "note": "",
+    "poster": "/OjJ2eZFMr0InHxjYCQXwxDoo4v.jpg",
+    "rank": 29
+  },
+  {
+    "id": "hera-pheri-2000",
+    "title": "Hera Pheri",
+    "year": 2000,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "tmdbId": 21614,
+    "note": "",
+    "poster": "/23MKGUPT5laTStim4TaGhfgSltu.jpg"
+  },
+  {
+    "id": "pk-2014",
+    "title": "PK",
+    "year": 2014,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Science Fiction"
+    ],
+    "tmdbId": 297222,
+    "note": "",
+    "poster": "/z2x2Y4tncefsIU7h82gmUM5vnBJ.jpg",
+    "rank": 27
+  },
+  {
+    "id": "war-dogs-2016",
+    "title": "War Dogs",
+    "year": 2016,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "tmdbId": 308266,
+    "note": "",
+    "poster": "/mDcPRjZC1bb6LavFU3gwsWdVfCM.jpg",
+    "rank": 117
+  },
+  {
+    "id": "the-big-short-2015",
+    "title": "The Big Short",
+    "year": 2015,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tmdbId": 318846,
+    "note": "",
+    "poster": "/scVEaJEwP8zUix8vgmMoJJ9Nq0w.jpg",
+    "rank": 10
+  },
+  {
+    "id": "ocean-s-eleven-2001",
+    "title": "Ocean's Eleven",
+    "year": 2001,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 161,
+    "note": "",
+    "poster": "/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg",
+    "rank": 83
+  },
+  {
+    "id": "baby-driver-2017",
+    "title": "Baby Driver",
+    "year": 2017,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "tmdbId": 339403,
+    "note": "",
+    "poster": "/tYzFuYXmT8LOYASlFCkaPiAFAl0.jpg",
+    "rank": 44
+  },
+  {
+    "id": "the-italian-job-2003",
+    "title": "The Italian Job",
+    "year": 2003,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Crime",
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 9654,
+    "note": "",
+    "poster": "/eSkjK4kctyrWpFhxl35GPvSs6tI.jpg",
+    "rank": 55
+  },
+  {
+    "id": "catch-me-if-you-can-2002",
+    "title": "Catch Me If You Can",
+    "year": 2002,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "tmdbId": 640,
+    "note": "",
+    "poster": "/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg",
+    "rank": 60
+  },
+  {
+    "id": "the-wolf-of-wall-street-2013",
+    "title": "The Wolf of Wall Street",
+    "year": 2013,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Comedy"
+    ],
+    "tmdbId": 106646,
+    "note": "",
+    "poster": "/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg",
+    "rank": 9
+  },
+  {
+    "id": "gone-in-60-seconds-2000",
+    "title": "Gone in 60 Seconds",
+    "year": 2000,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 9679,
+    "note": "",
+    "poster": "/fToQDmkBtiXYGh9xfgAh3gpo6GZ.jpg"
+  },
+  {
+    "id": "sherlock-holmes-2009",
+    "title": "Sherlock Holmes",
+    "year": 2009,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Action",
+      "Adventure"
+    ],
+    "tmdbId": 10528,
+    "note": "",
+    "poster": "/momkKuWburNTqKBF6ez7rvhYVhE.jpg",
+    "rank": 55
+  },
+  {
+    "id": "murder-on-the-orient-express-2017",
+    "title": "Murder on the Orient Express",
+    "year": 2017,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Drama"
+    ],
+    "tmdbId": 392044,
+    "note": "",
+    "poster": "/7GtdJU6iAg6fjQu3E3zta3bIAQh.jpg",
+    "rank": 56
+  },
+  {
+    "id": "glass-onion-a-knives-out-mystery-2022",
+    "title": "Glass Onion: A Knives Out Mystery",
+    "year": 2022,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Mystery"
+    ],
+    "tmdbId": 661374,
+    "note": "",
+    "poster": "/vDGr1YdrlfbU9wxTOdpf3zChmv9.jpg",
+    "rank": 54
+  },
+  {
+    "id": "source-code-2011",
+    "title": "Source Code",
+    "year": 2011,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction",
+      "Mystery"
+    ],
+    "tmdbId": 45612,
+    "note": "",
+    "poster": "/nTr0lvAzeQmUjgSgDEHTJpnrxTz.jpg",
+    "rank": 72
+  },
+  {
+    "id": "andhadhun-2018",
+    "title": "Andhadhun",
+    "year": 2018,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Comedy",
+      "Mystery"
+    ],
+    "tmdbId": 534780,
+    "note": "",
+    "poster": "/cAtK4YBeVxObK9mZqQfNaVWAFAM.jpg",
+    "rank": 28
+  },
+  {
+    "id": "suzume-2022",
+    "title": "Suzume",
+    "year": 2022,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Drama"
+    ],
+    "tmdbId": 916224,
+    "note": "",
+    "poster": "/yStW1TXF5s7Tbtu9KjIZEaWl6HL.jpg",
+    "rank": 38
+  },
+  {
+    "id": "a-silent-voice-2016",
+    "title": "A Silent Voice",
+    "year": 2016,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Romance"
+    ],
+    "tmdbId": 378064,
+    "note": "",
+    "poster": "/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg",
+    "rank": 16
+  },
+  {
+    "id": "demon-slayer-mugen-train-2020",
+    "title": "Demon Slayer: Mugen Train",
+    "year": 2020,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Animation",
+      "Action",
+      "Fantasy",
+      "Drama"
+    ],
+    "tmdbId": 635302,
+    "note": "",
+    "poster": "/h8Rb9gBr48ODIwYUttZNYeMWeUU.jpg",
+    "rank": 36
+  },
+  {
+    "id": "jujutsu-kaisen-0-2021",
+    "title": "Jujutsu Kaisen 0",
+    "year": 2021,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Animation",
+      "Action",
+      "Fantasy"
+    ],
+    "tmdbId": 810693,
+    "note": "",
+    "poster": "/23oJaeBh0FDk2mQ2P240PU9Xxfh.jpg",
+    "rank": 37
+  },
+  {
+    "id": "valkyrie-2008",
+    "title": "Valkyrie",
+    "year": 2008,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Thriller",
+      "Drama",
+      "History",
+      "War"
+    ],
+    "tmdbId": 2253,
+    "note": "",
+    "poster": "/8eoRtXswC8IQDsqW7iJWO56NhAv.jpg",
+    "rank": 86
+  },
+  {
+    "id": "american-sniper-2014",
+    "title": "American Sniper",
+    "year": 2014,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "War",
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 190859,
+    "note": "",
+    "poster": "/i1U46OwMc6vlm7OoSUKfqUH615e.jpg",
+    "rank": 88
+  },
+  {
+    "id": "lone-survivor-2013",
+    "title": "Lone Survivor",
+    "year": 2013,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Thriller",
+      "War",
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 193756,
+    "note": "",
+    "poster": "/zaBIrloyhGK7iNTZMb3f9SARsl8.jpg",
+    "rank": 92
+  },
+  {
+    "id": "uri-the-surgical-strike-2019",
+    "title": "Uri: The Surgical Strike",
+    "year": 2019,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "tmdbId": 554600,
+    "note": "",
+    "poster": "/yNySAgpAnWmPpYinim9E0tUzJWG.jpg",
+    "rank": 96
+  },
+  {
+    "id": "shershaah-2021",
+    "title": "Shershaah",
+    "year": 2021,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "War",
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 599925,
+    "note": "",
+    "poster": "/eRtfIbRaw0jYGRME4dT57GkxMpf.jpg",
+    "rank": 95
+  },
+  {
+    "id": "baahubali-the-beginning-2015",
+    "title": "Baahubali: The Beginning",
+    "year": 2015,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Drama"
+    ],
+    "tmdbId": 256040,
+    "note": "",
+    "rank": 31,
+    "poster": "/9BAjt8nSSms62uOVYn1t3C3dVto.jpg"
+  },
+  {
+    "id": "kgf-chapter-1-2018",
+    "title": "K.G.F: Chapter 1",
+    "year": 2018,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 564147,
+    "note": "",
+    "rank": 58,
+    "poster": "/yTbs8g4S9PArro4XcIYfTuMbaVu.jpg"
+  },
+  {
+    "id": "harry-potter-and-the-chamber-of-secrets-2002",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "year": 2002,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Family"
+    ],
+    "tmdbId": 672,
+    "note": "",
+    "rank": 40,
+    "poster": "/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg"
+  },
+  {
+    "id": "harry-potter-and-the-goblet-of-fire-2005",
+    "title": "Harry Potter and the Goblet of Fire",
+    "year": 2005,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Family"
+    ],
+    "tmdbId": 674,
+    "note": "",
+    "rank": 39,
+    "poster": "/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg"
+  },
+  {
+    "id": "the-man-from-nowhere-2010",
+    "title": "The Man from Nowhere",
+    "year": 2010,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 51608,
+    "note": "Queued up, curious about this one.",
+    "poster": "/9QJ3cPpYgoPfhRnRPxpQUfx790r.jpg"
+  },
+  {
+    "id": "shutter-island-2010",
+    "title": "Shutter Island",
+    "year": 2010,
+    "status": "watchlist",
+    "genres": [
+      "Thriller",
+      "Mystery",
+      "Crime"
+    ],
+    "tmdbId": 11324,
+    "note": "Queued up, curious about this one.",
+    "poster": "/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg"
+  },
+  {
+    "id": "man-on-fire-2004",
+    "title": "Man on Fire",
+    "year": 2004,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "tmdbId": 9509,
+    "note": "Queued up, curious about this one.",
+    "poster": "/grCGLCcTHv9TChibzOwzUpykcjB.jpg"
+  },
+  {
+    "id": "django-unchained-2012",
+    "title": "Django Unchained",
+    "year": 2012,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "tmdbId": 68718,
+    "note": "Queued up, curious about this one.",
+    "poster": "/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg"
+  },
+  {
+    "id": "mystic-river-2003",
+    "title": "Mystic River",
+    "year": 2003,
+    "status": "watchlist",
+    "genres": [
+      "Thriller",
+      "Drama",
+      "Mystery",
+      "Crime"
+    ],
+    "tmdbId": 322,
+    "note": "Queued up, curious about this one.",
+    "poster": "/hCHVDbo6XJGj3r2i4hVjKhE0GKF.jpg"
+  },
+  {
+    "id": "the-wailing-2016",
+    "title": "The Wailing",
+    "year": 2016,
+    "status": "watchlist",
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "tmdbId": 293670,
+    "note": "Queued up, curious about this one.",
+    "poster": "/lWE9ih9qgjx8HatYboP7fG0nri.jpg"
+  },
+  {
+    "id": "black-swan-2010",
+    "title": "Black Swan",
+    "year": 2010,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Horror"
+    ],
+    "tmdbId": 44214,
+    "note": "Queued up, curious about this one.",
+    "poster": "/viWheBd44bouiLCHgNMvahLThqx.jpg"
+  },
+  {
+    "id": "dark-city-1998",
+    "title": "Dark City",
+    "year": 1998,
+    "status": "watchlist",
+    "genres": [
+      "Mystery",
+      "Science Fiction"
+    ],
+    "tmdbId": 2666,
+    "note": "Queued up, curious about this one.",
+    "poster": "/tNPEGju4DpTdbhBphNmZoEi9Bd3.jpg"
+  },
+  {
+    "id": "predestination-2014",
+    "title": "Predestination",
+    "year": 2014,
+    "status": "watchlist",
+    "genres": [
+      "Science Fiction",
+      "Thriller"
+    ],
+    "tmdbId": 206487,
+    "note": "Queued up, curious about this one.",
+    "poster": "/38Xr1JnV1ZcLQ55zmdSp6n475cZ.jpg"
+  },
+  {
+    "id": "training-day-2001",
+    "title": "Training Day",
+    "year": 2001,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "tmdbId": 2034,
+    "note": "Queued up, curious about this one.",
+    "poster": "/bUeiwBQdupBLQthMCHKV7zv56uv.jpg"
+  },
+  {
+    "id": "ford-v-ferrari-2019",
+    "title": "Ford v Ferrari",
+    "year": 2019,
+    "status": "watchlist",
+    "genres": [
+      "Drama",
+      "History",
+      "Action"
+    ],
+    "tmdbId": 359724,
+    "note": "Queued up, curious about this one.",
+    "poster": "/dR1Ju50iudrOh3YgfwkAU1g2HZe.jpg"
+  },
+  {
+    "id": "the-equalizer-2014",
+    "title": "The Equalizer",
+    "year": 2014,
+    "genres": [
+      "Thriller",
+      "Action",
+      "Crime"
+    ],
+    "tmdbId": 156022,
+    "note": "",
+    "poster": "/9u4yW7yPA0BQ2pv9XwiNzItwvp8.jpg",
+    "status": "watched",
+    "tier": "A",
+    "rank": 59
+  },
+  {
+    "id": "the-handmaiden-2016",
+    "title": "The Handmaiden",
+    "year": 2016,
+    "status": "watchlist",
+    "genres": [
+      "Thriller",
+      "Drama",
+      "Romance"
+    ],
+    "tmdbId": 290098,
+    "note": "Queued up, curious about this one.",
+    "poster": "/dLlH4aNHdnmf62umnInL8xPlPzw.jpg"
+  },
+  {
+    "id": "extraction-2020",
+    "title": "Extraction",
+    "year": 2020,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 545609,
+    "note": "Queued up, curious about this one.",
+    "poster": "/nygOUcBKPHFTbxsYRFZVePqgPK6.jpg"
+  },
+  {
+    "id": "equilibrium-2002",
+    "title": "Equilibrium",
+    "year": 2002,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "tmdbId": 7299,
+    "note": "Queued up, curious about this one.",
+    "poster": "/yQuovle5Ov6q69XSdTNdH52eANc.jpg"
+  },
+  {
+    "id": "dune-part-three-2026",
+    "title": "Dune: Part Three",
+    "year": 2026,
+    "status": "watched",
+    "tier": "S",
+    "genres": [
+      "Science Fiction",
+      "Adventure"
+    ],
+    "tmdbId": 1170608,
+    "note": "Peak cinema, peak conclusion.",
+    "rank": 8,
+    "poster": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg"
+  },
+  {
+    "id": "the-equalizer-2-2018",
+    "title": "The Equalizer 2",
+    "year": 2018,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 345887,
+    "note": "",
+    "rank": 128,
+    "poster": "/cQvc9N6JiMVKqol3wcYrGshsIdZ.jpg"
+  },
+  {
+    "id": "the-equalizer-3-2023",
+    "title": "The Equalizer 3",
+    "year": 2023,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 926393,
+    "note": "",
+    "rank": 129,
+    "poster": "/b0Ej6fnXAP8fK75hlyi2jKqdhHz.jpg"
+  },
+  {
+    "id": "first-blood-1982",
+    "title": "First Blood",
+    "year": 1982,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Drama"
+    ],
+    "tmdbId": 1368,
+    "note": "The one that is actually a movie about a broken vet. Everything after forgot that.",
+    "poster": "/a9sa6ERZCpplbPEO7OMWE763CLD.jpg",
+    "rank": 42
+  },
+  {
+    "id": "rambo-2008",
+    "title": "Rambo",
+    "year": 2008,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Thriller",
+      "War"
+    ],
+    "tmdbId": 7555,
+    "note": "Stallone stopped pretending. Gore goes brrr.",
+    "poster": "/3mInub5c8o00H7EJ1TrjAqOzIuc.jpg",
+    "rank": 90
+  },
+  {
+    "id": "the-mechanic-2011",
+    "title": "The Mechanic",
+    "year": 2011,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 27582,
+    "note": "Statham, a quiet job, a clean kill. Statham doing Statham, done well.",
+    "poster": "/k37axEHszFP9WOVvbozxF0r7X7g.jpg",
+    "rank": 91
+  },
+  {
+    "id": "death-race-2008",
+    "title": "Death Race",
+    "year": 2008,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "tmdbId": 10483,
+    "note": "Cars with guns. Watched it with the bro, no regrets.",
+    "poster": "/8ASwIBJSyUXUdlPLVjExnOghBar.jpg",
+    "rank": 94
+  },
+  {
+    "id": "the-transporter-2002",
+    "title": "The Transporter",
+    "year": 2002,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 4108,
+    "note": "Oil-slick fight scene is the best Statham ever got. Three rules, zero brain cells.",
+    "poster": "/dncJ81z1BahrT3ogLvlxOUC5n4u.jpg",
+    "rank": 98
+  },
+  {
+    "id": "the-expendables-2-2012",
+    "title": "The Expendables 2",
+    "year": 2012,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "tmdbId": 76163,
+    "note": "Every action uncle in one room. Peak dumb fun.",
+    "poster": "/74rTIGyGoIu5KSxDVMdr8H3MtMo.jpg",
+    "rank": 108
+  },
+  {
+    "id": "transporter-2-2005",
+    "title": "Transporter 2",
+    "year": 2005,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 9335,
+    "note": "Fire hose, car flip, nonsense. Still works.",
+    "poster": "/cdm17vK8PxHfTi7ayZf6WKbOgUO.jpg",
+    "rank": 110
+  },
+  {
+    "id": "rambo-first-blood-part-ii-1985",
+    "title": "Rambo: First Blood Part II",
+    "year": 1985,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller",
+      "War"
+    ],
+    "tmdbId": 1369,
+    "note": "Rambo wins Vietnam alone. Ridiculous, loud, mighty fun.",
+    "poster": "/fVwRtWqEPdsCH21BVDGqgkAQcff.jpg",
+    "rank": 114
+  },
+  {
+    "id": "rambo-iii-1988",
+    "title": "Rambo III",
+    "year": 1988,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller",
+      "War"
+    ],
+    "tmdbId": 1370,
+    "note": "Same formula, bigger budget, less point.",
+    "poster": "/pTVm2HrqV5kOt8tG4ZURNuhrmAq.jpg"
+  },
+  {
+    "id": "the-expendables-2010",
+    "title": "The Expendables",
+    "year": 2010,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Thriller",
+      "Adventure",
+      "Action"
+    ],
+    "tmdbId": 27578,
+    "note": "Cast list is the movie. The movie is not.",
+    "poster": "/j09ZkH6R4JWVylBcDai1laCmGw7.jpg"
+  },
+  {
+    "id": "the-expendables-3-2014",
+    "title": "The Expendables 3",
+    "year": 2014,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "tmdbId": 138103,
+    "note": "More uncles, less fun. PG-13 killed it.",
+    "poster": "/utS5euWHlEdKBNnEFwjpZ2oGuhF.jpg"
+  },
+  {
+    "id": "transporter-3-2008",
+    "title": "Transporter 3",
+    "year": 2008,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 13387,
+    "note": "Statham tethered to a car by a bracelet. Series ran out of road.",
+    "poster": "/o4w9VF3GRZuXe9NHHvZ07pJespl.jpg"
+  },
+  {
+    "id": "mechanic-resurrection-2016",
+    "title": "Mechanic: Resurrection",
+    "year": 2016,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller",
+      "Adventure"
+    ],
+    "tmdbId": 278924,
+    "note": "Jessica Alba on a yacht, Statham on autopilot.",
+    "poster": "/bG3Q6EFcngpPn7uPuQTzTuq9DgV.jpg"
+  },
+  {
+    "id": "rambo-last-blood-2019",
+    "title": "Rambo: Last Blood",
+    "year": 2019,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Drama"
+    ],
+    "tmdbId": 522938,
+    "note": "Rambo does Home Alone with a tunnel. Why.",
+    "poster": "/kTQ3J8oTTKofAVLYnds2cHUz9KO.jpg"
+  },
+  {
+    "id": "expend4bles-2023",
+    "title": "Expend4bles",
+    "year": 2023,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "tmdbId": 299054,
+    "note": "The franchise ended with a whimper and a Jacob Scipio.",
+    "poster": "/iwsMu0ehRPbtaSxqiaUDQB9qMWT.jpg"
+  },
+  {
+    "id": "the-transporter-refueled-2015",
+    "title": "The Transporter Refueled",
+    "year": 2015,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 287948,
+    "note": "No Statham. Rules broken: the one that mattered.",
+    "poster": "/71kaQfdrMy0LHSeLRADsvlDGCgb.jpg"
+  },
+  {
+    "id": "harry-potter-and-the-order-of-the-phoenix-2007",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "year": 2007,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 675,
+    "note": "Umbridge is the real villain. Pink cardigan, zero mercy.",
+    "poster": "/5aOyriWkPec0zUDxmHFP9qMmBaj.jpg",
+    "rank": 41
+  },
+  {
+    "id": "harry-potter-and-the-half-blood-prince-2009",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "year": 2009,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 767,
+    "note": "Pretty, moody, and mostly Quidditch and teen crushes before the funeral.",
+    "poster": "/z7uo9zmQdQwU5ZJHFpv2Upl30i1.jpg",
+    "rank": 70
+  },
+  {
+    "id": "harry-potter-and-the-deathly-hallows-part-1-2010",
+    "title": "Harry Potter and the Deathly Hallows: Part 1",
+    "year": 2010,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 12444,
+    "note": "Camping simulator with a good Ron meltdown. Setup for Part 2.",
+    "poster": "/iGoXIpQb7Pot00EEdwpwPajheZ5.jpg",
+    "rank": 68
+  },
+  {
+    "id": "return-of-the-jedi-1983",
+    "title": "Return of the Jedi",
+    "year": 1983,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 1892,
+    "note": "Ewoks aside, the Emperor scene and the speeder-bike chase carry it.",
+    "poster": "/jQYlydvHm3kUix1f8prMucrplhm.jpg",
+    "rank": 35
+  },
+  {
+    "id": "rogue-one-a-star-wars-story-2016",
+    "title": "Rogue One: A Star Wars Story",
+    "year": 2016,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 330459,
+    "note": "Everyone dies and it works. Vader hallway is the best 2 minutes in the saga.",
+    "poster": "/1zoZ0e2q34FUnT7xuEnGazBFrbL.jpg",
+    "rank": 49
+  },
+  {
+    "id": "star-wars-episode-iii-revenge-of-the-sith-2005",
+    "title": "Star Wars: Episode III - Revenge of the Sith",
+    "year": 2005,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 1895,
+    "note": "The prequel that earned its tragedy. Hello there.",
+    "poster": "/xfSAoBEm9MNBjmlNcDYLvLSMlnq.jpg",
+    "rank": 65
+  },
+  {
+    "id": "star-wars-the-force-awakens-2015",
+    "title": "Star Wars: The Force Awakens",
+    "year": 2015,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 140607,
+    "note": "A remake of A New Hope with better cast. Han, Chewie, home.",
+    "poster": "/wqnLdwVXoBjKibFRR5U3y0aDUhs.jpg",
+    "rank": 103
+  },
+  {
+    "id": "star-wars-episode-i-the-phantom-menace-1999",
+    "title": "Star Wars: Episode I - The Phantom Menace",
+    "year": 1999,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 1893,
+    "note": "Pod race slaps. The rest is trade-route politics and Jar Jar.",
+    "poster": "/6wkfovpn7Eq8dYNKaG5PY3q2oq6.jpg"
+  },
+  {
+    "id": "star-wars-episode-ii-attack-of-the-clones-2002",
+    "title": "Star Wars: Episode II - Attack of the Clones",
+    "year": 2002,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 1894,
+    "note": "\"I hate sand.\" Neither of us is wrong.",
+    "poster": "/oZNPzxqM2s5DyVWab09NTQScDQt.jpg"
+  },
+  {
+    "id": "star-wars-the-last-jedi-2017",
+    "title": "Star Wars: The Last Jedi",
+    "year": 2017,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 181808,
+    "note": "Casino planet, space Poppins and a mad Luke. Divisive for a reason.",
+    "poster": "/kOVEVeg59E0wsnXmF9nrh6OmWII.jpg"
+  },
+  {
+    "id": "star-wars-the-rise-of-skywalker-2019",
+    "title": "Star Wars: The Rise of Skywalker",
+    "year": 2019,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 181812,
+    "note": "Somehow Palpatine returned. Nobody explained why.",
+    "poster": "/db32LaOibwEliAmSL2jjDF6oDdj.jpg"
+  },
+  {
+    "id": "crank-2006",
+    "title": "Crank",
+    "year": 2006,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 1948,
+    "note": "Statham with a poison clock. 90 minutes of pure nonsense, no brakes.",
+    "poster": "/rsKmhnvzJezjwC1Ud2Hh37oNpdQ.jpg",
+    "rank": 89
+  },
+  {
+    "id": "crank-high-voltage-2009",
+    "title": "Crank: High Voltage",
+    "year": 2009,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 15092,
+    "note": "Replaces his heart with a battery. More stupid, less fun.",
+    "poster": "/tzTC4EEvF0OPL63frEiogxL2T8M.jpg"
+  },
+  {
+    "id": "creed-2015",
+    "title": "Creed",
+    "year": 2015,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Drama"
+    ],
+    "tmdbId": 312221,
+    "note": "Rocky passes the torch. Stallone should have won the Oscar.",
+    "poster": "/1BfTsk5VWuw8FCocAhCyqnRbEzq.jpg",
+    "rank": 15
+  },
+  {
+    "id": "die-hard-with-a-vengeance-1995",
+    "title": "Die Hard: With a Vengeance",
+    "year": 1995,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 1572,
+    "note": "Zeus and McClane run Harlem. Best of the sequels.",
+    "poster": "/buqmCdFQEWwEpL3agGgg2GVjN2d.jpg",
+    "rank": 43
+  },
+  {
+    "id": "die-hard-2-1990",
+    "title": "Die Hard 2",
+    "year": 1990,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 1573,
+    "note": "Same trick, airport. Fine.",
+    "poster": "/ybki0UWO3OPhaM6MSniuKC7sy1R.jpg",
+    "rank": 49
+  },
+  {
+    "id": "live-free-or-die-hard-2007",
+    "title": "Live Free or Die Hard",
+    "year": 2007,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 1571,
+    "note": "Mac vs the fire sale. Over the top and loud.",
+    "poster": "/31TT47YjBl7a7uvJ3ff1nrirXhP.jpg",
+    "rank": 61
+  },
+  {
+    "id": "lethal-weapon-1987",
+    "title": "Lethal Weapon",
+    "year": 1987,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 941,
+    "note": "Riggs and Murtaugh. Too old for this, still great.",
+    "poster": "/6gt44oqb4nE8vflPElffeGwsHVl.jpg",
+    "rank": 46
+  },
+  {
+    "id": "commando-1985",
+    "title": "Commando",
+    "year": 1985,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "tmdbId": 10999,
+    "note": "Schwarzenegger kills an entire island and quips about it.",
+    "poster": "/ollPAAAgZ7euU8VisfqU3cuXhZ6.jpg",
+    "rank": 111
+  },
+  {
+    "id": "wrath-of-man-2021",
+    "title": "Wrath of Man",
+    "year": 2021,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Drama"
+    ],
+    "tmdbId": 637649,
+    "note": "Statham gets dark and quiet. Surprisingly good Guy Ritchie.",
+    "poster": "/M7SUK85sKjaStg4TKhlAVyGlz3.jpg",
+    "rank": 62
+  },
+  {
+    "id": "spy-2015",
+    "title": "Spy",
+    "year": 2015,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "tmdbId": 238713,
+    "note": "Statham stealing the movie as the idiot. Kills it.",
+    "poster": "/vPBmfMHxQvRRNGYD5S5ko2KnX56.jpg",
+    "rank": 99
+  },
+  {
+    "id": "safe-2012",
+    "title": "Safe",
+    "year": 2012,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 72387,
+    "note": "Statham protects a kid. Basically The Equalizer with chopsticks.",
+    "poster": "/kOCpkoMUVae9UIf85gO71SyjLbW.jpg",
+    "rank": 97
+  },
+  {
+    "id": "cliffhanger-1993",
+    "title": "Cliffhanger",
+    "year": 1993,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "tmdbId": 9350,
+    "note": "Stallone, snow and an absurd opening. Peak 90s.",
+    "poster": "/b28DOM54OHb1c7Lsk6Nu7Kwuonj.jpg",
+    "rank": 113
+  },
+  {
+    "id": "demolition-man-1993",
+    "title": "Demolition Man",
+    "year": 1993,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Crime",
+      "Action",
+      "Science Fiction"
+    ],
+    "tmdbId": 9739,
+    "note": "Three seashells. Stallone vs Snipes in the future.",
+    "poster": "/dq6AmlVFo92PRuoLCcIyFdoRuxf.jpg",
+    "rank": 93
+  },
+  {
+    "id": "the-fast-and-the-furious-2001",
+    "title": "The Fast and the Furious",
+    "year": 2001,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 9799,
+    "note": "Street racing and DVD hacks. Where the family started.",
+    "poster": "/gqY0ITBgT7A82poL9jv851qdnIb.jpg",
+    "rank": 123
+  },
+  {
+    "id": "fast-furious-6-2013",
+    "title": "Fast & Furious 6",
+    "year": 2013,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "tmdbId": 82992,
+    "note": "The runway that never ends. Pure nonsense.",
+    "poster": "/thSmnRdrzPBBospIOJjLZBReqzo.jpg",
+    "rank": 126
+  },
+  {
+    "id": "furious-7-2015",
+    "title": "Furious 7",
+    "year": 2015,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 168259,
+    "note": "Paul Walker send-off. Cars fly between skyscrapers.",
+    "poster": "/wurKlC3VKUgcfsn0K51MJYEleS2.jpg",
+    "rank": 124
+  },
+  {
+    "id": "the-meg-2018",
+    "title": "The Meg",
+    "year": 2018,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Horror"
+    ],
+    "tmdbId": 345940,
+    "note": "Jaws, but Statham and a bathtub.",
+    "poster": "/eyWICPcxOuTcDDDbTMOZawoOn8d.jpg"
+  },
+  {
+    "id": "parker-2013",
+    "title": "Parker",
+    "year": 2013,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "tmdbId": 119283,
+    "note": "Statham vs Jennifer Lopez. Nothing sticks.",
+    "poster": "/ocTaizFzASVPClHsx6VRBi5yP9Z.jpg"
+  },
+  {
+    "id": "hummingbird-2013",
+    "title": "Hummingbird",
+    "year": 2013,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 136418,
+    "note": "Statham as a homeless vet turned fixer. Moody, odd and fine.",
+    "poster": "/m1EVOMMeCD75bBUPTfejSPzGDrb.jpg"
+  },
+  {
+    "id": "fast-furious-presents-hobbs-shaw-2019",
+    "title": "Fast & Furious Presents: Hobbs & Shaw",
+    "year": 2019,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "tmdbId": 384018,
+    "note": "The Rock and Statham banter for 2 hours. Fine, not the Fast ones.",
+    "poster": "/qRyy2UmjC5ur9bDi3kpNNRCc5nc.jpg"
+  },
+  {
+    "id": "cobra-1986",
+    "title": "Cobra",
+    "year": 1986,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 9874,
+    "note": "Stallone in shades vs the Night Slasher. 80s cop cheese.",
+    "poster": "/rCN9c1NfxjfgMkTPFATOzUkNEyg.jpg"
+  },
+  {
+    "id": "escape-plan-2013",
+    "title": "Escape Plan",
+    "year": 2013,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 107846,
+    "note": "Stallone and Schwarzenegger in a prison. Cast list > movie.",
+    "poster": "/qOZPLflxDqKogu9v9hYw3lolxGs.jpg"
+  },
+  {
+    "id": "judge-dredd-1995",
+    "title": "Judge Dredd",
+    "year": 1995,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Science Fiction",
+      "Action"
+    ],
+    "tmdbId": 9482,
+    "note": "Helmet off, brain off. Rob Schneider.",
+    "poster": "/cfSnKn8NDU3m8UxihjVcYprA0Aq.jpg"
+  },
+  {
+    "id": "2-fast-2-furious-2003",
+    "title": "2 Fast 2 Furious",
+    "year": 2003,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 584,
+    "note": "Tyrese and Paul Walker. Miami. Fine.",
+    "poster": "/6nDZExrDKIXvSAghsFKVFRVJuSf.jpg"
+  },
+  {
+    "id": "the-fast-and-the-furious-tokyo-drift-2006",
+    "title": "The Fast and the Furious: Tokyo Drift",
+    "year": 2006,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 9615,
+    "note": "Drifting in Tokyo. Han is the best part.",
+    "poster": "/46xqGOwHbh2TH2avWSw3SMXph4E.jpg"
+  },
+  {
+    "id": "fast-furious-2009",
+    "title": "Fast & Furious",
+    "year": 2009,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 13804,
+    "note": "Reunion. Brooding Dom, little else.",
+    "poster": "/lUtVoRukW7WNtUySwd8hWlByBds.jpg"
+  },
+  {
+    "id": "the-fate-of-the-furious-2017",
+    "title": "The Fate of the Furious",
+    "year": 2017,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 337339,
+    "note": "Dom turns on the family. Baby shows up. Wild.",
+    "poster": "/dImWM7GJqryWJO9LHa3XQ8DD5NH.jpg"
+  },
+  {
+    "id": "f9-2021",
+    "title": "F9",
+    "year": 2021,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime"
+    ],
+    "tmdbId": 385128,
+    "note": "Cars in space, finally. Thought it would be dumber.",
+    "poster": "/deEmLILTPejEb6OGsXRJ5MCvyDW.jpg"
+  },
+  {
+    "id": "fast-x-2023",
+    "title": "Fast X",
+    "year": 2023,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tmdbId": 385687,
+    "note": "Jason Momoa as a camp villain. Franchise needs to stop.",
+    "poster": "/fiVW06jE7z9YnO4trhaMEdclSiC.jpg"
+  },
+  {
+    "id": "solo-a-star-wars-story-2018",
+    "title": "Solo: A Star Wars Story",
+    "year": 2018,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "tmdbId": 348350,
+    "note": "Solo with no Solo. Hans deserved better.",
+    "poster": "/4oD6VEccFkorEBTEDXtpLAaz0Rl.jpg"
+  },
+  {
+    "id": "predator-2-1990",
+    "title": "Predator 2",
+    "year": 1990,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 169,
+    "note": "Predator in LA. Danny Glover tries.",
+    "poster": "/83X4VwY9sdSJykskmsplIVG0a4h.jpg"
+  },
+  {
+    "id": "creed-ii-2018",
+    "title": "Creed II",
+    "year": 2018,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Drama"
+    ],
+    "tmdbId": 480530,
+    "note": "Dragos back and the father-son revenge lands. Good, not Creed.",
+    "poster": "/v3QyboWRoA4O9RbcsqH8tJMe8EB.jpg",
+    "rank": 100
+  },
+  {
+    "id": "creed-iii-2023",
+    "title": "Creed III",
+    "year": 2023,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Drama"
+    ],
+    "tmdbId": 677179,
+    "note": "Michael B. Jordan directs with anime fight framing. Villain is the best part.",
+    "poster": "/cvsXj3I9Q2iyyIo95AecSd1tad7.jpg"
+  },
+  {
+    "id": "iron-man-2008",
+    "title": "Iron Man",
+    "year": 2008,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "tmdbId": 1726,
+    "note": "Downey made the MCU. Hello, suit.",
+    "poster": "/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+    "rank": 52
+  },
+  {
+    "id": "the-avengers-2012",
+    "title": "The Avengers",
+    "year": 2012,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "tmdbId": 24428,
+    "note": "Hulk smash. The long take and the shawarma still hold up.",
+    "poster": "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+    "rank": 27
+  },
+  {
+    "id": "captain-america-the-winter-soldier-2014",
+    "title": "Captain America: The Winter Soldier",
+    "year": 2014,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 100402,
+    "note": "Best Marvel thriller. Elevator fight, bridge fight, no filler.",
+    "poster": "/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
+    "rank": 30
+  },
+  {
+    "id": "avengers-endgame-2019",
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Adventure",
+      "Science Fiction",
+      "Action"
+    ],
+    "tmdbId": 299534,
+    "note": "Portals scene. Three hours of payoff.",
+    "poster": "/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+    "rank": 25
+  },
+  {
+    "id": "spider-man-no-way-home-2021",
+    "title": "Spider-Man: No Way Home",
+    "year": 2021,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 634649,
+    "note": "Three Spideys. Fan service that actually works.",
+    "poster": "/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+    "rank": 59
+  },
+  {
+    "id": "deadpool-wolverine-2024",
+    "title": "Deadpool & Wolverine",
+    "year": 2024,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Science Fiction"
+    ],
+    "tmdbId": 533535,
+    "note": "Loud, filthy and a love letter to Fox Marvel.",
+    "poster": "/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+    "rank": 33
+  },
+  {
+    "id": "mission-impossible-ghost-protocol-2011",
+    "title": "Mission: Impossible - Ghost Protocol",
+    "year": 2011,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Adventure"
+    ],
+    "tmdbId": 56292,
+    "note": "Burj Khalifa climb. Peak MI stunt.",
+    "poster": "/eRZTGx7GsiKqPch96k27LK005ZL.jpg",
+    "rank": 11
+  },
+  {
+    "id": "mission-impossible-rogue-nation-2015",
+    "title": "Mission: Impossible - Rogue Nation",
+    "year": 2015,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "tmdbId": 177677,
+    "note": "Opera sequence and the plane door. Rebecca Ferguson steals it.",
+    "poster": "/fRJLXQBHK2wyznK5yZbO7vmsuVK.jpg",
+    "rank": 50
+  },
+  {
+    "id": "mission-impossible-dead-reckoning-part-one-2023",
+    "title": "Mission: Impossible - Dead Reckoning Part One",
+    "year": 2023,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "tmdbId": 575264,
+    "note": "Bike off the cliff. Train sequence is the best part.",
+    "poster": "/NNxYkU70HPurnNCSiCjYAmacwm.jpg",
+    "rank": 51
+  },
+  {
+    "id": "the-bourne-supremacy-2004",
+    "title": "The Bourne Supremacy",
+    "year": 2004,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "tmdbId": 2502,
+    "note": "Shaky cam, Moscow chase. Pure Greengrass.",
+    "poster": "/jupG9sFT64YwM8PSkwkUD2wHcYD.jpg",
+    "rank": 81
+  },
+  {
+    "id": "skyfall-2012",
+    "title": "Skyfall",
+    "year": 2012,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "tmdbId": 37724,
+    "note": "Deakins shots and Bardem. Bond at its best.",
+    "poster": "/d0IVecFQvsGdSbnMAHqiYsNYaJT.jpg",
+    "rank": 7
+  },
+  {
+    "id": "taken-2008",
+    "title": "Taken",
+    "year": 2008,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 8681,
+    "note": "\"I will find you.\" Neeson changed action movies.",
+    "poster": "/ognkaUSNgJe1a2pjB4UNdzEo5jT.jpg",
+    "rank": 63
+  },
+  {
+    "id": "olympus-has-fallen-2013",
+    "title": "Olympus Has Fallen",
+    "year": 2013,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 117263,
+    "note": "Die Hard in the White House. Butler growls.",
+    "poster": "/u3GTFGwesNBNd0t1hiLaEk1iqZU.jpg"
+  },
+  {
+    "id": "kingsman-the-secret-service-2015",
+    "title": "Kingsman: The Secret Service",
+    "year": 2015,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Crime",
+      "Comedy",
+      "Action"
+    ],
+    "tmdbId": 207703,
+    "note": "Church fight scene. Colin Firth with an umbrella.",
+    "poster": "/r6q9wZK5a2K51KFj4LWVID6Ja1r.jpg",
+    "rank": 31
+  },
+  {
+    "id": "kingsman-the-golden-circle-2017",
+    "title": "Kingsman: The Golden Circle",
+    "year": 2017,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Crime",
+      "Comedy",
+      "Action"
+    ],
+    "tmdbId": 343668,
+    "note": "Same charm, thinner plot. Elton John is the best part.",
+    "poster": "/34xBL6BXNYFqtHO9zhcgoakS4aP.jpg"
+  },
+  {
+    "id": "the-king-s-man-2021",
+    "title": "The King's Man",
+    "year": 2021,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "tmdbId": 476669,
+    "note": "Origin story nobody needed. Rasputin fight is great.",
+    "poster": "/iMjSfMUuCkCE7z5fzGtjeDusPD3.jpg"
+  },
+  {
+    "id": "bullet-train-2022",
+    "title": "Bullet Train",
+    "year": 2022,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Thriller"
+    ],
+    "tmdbId": 718930,
+    "note": "Brad Pitt on a train. Twins, snakes, chaos.",
+    "poster": "/j8szC8OgrejDQjjMKSVXyaAjw3V.jpg",
+    "rank": 43
+  },
+  {
+    "id": "the-gray-man-2022",
+    "title": "The Gray Man",
+    "year": 2022,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 725201,
+    "note": "Netflix budget, Gosling and Evans. Forgot it in a week.",
+    "poster": "/8cXbitsS6dWQ5gfMTZdorpAAzEH.jpg"
+  },
+  {
+    "id": "rise-of-the-planet-of-the-apes-2011",
+    "title": "Rise of the Planet of the Apes",
+    "year": 2011,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Thriller",
+      "Action",
+      "Drama",
+      "Science Fiction"
+    ],
+    "tmdbId": 61791,
+    "note": "Caesar steals it. \"NO!\" scene is the best.",
+    "poster": "/oqA45qMyyo1TtrnVEBKxqmTPhbN.jpg",
+    "rank": 21
+  },
+  {
+    "id": "dawn-of-the-planet-of-the-apes-2014",
+    "title": "Dawn of the Planet of the Apes",
+    "year": 2014,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "tmdbId": 119450,
+    "note": "Apes on horseback. Koba is the real villain.",
+    "poster": "/mSmAc9G25fhOHH45SLEeagR0qi7.jpg",
+    "rank": 22
+  },
+  {
+    "id": "war-for-the-planet-of-the-apes-2017",
+    "title": "War for the Planet of the Apes",
+    "year": 2017,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Drama",
+      "Science Fiction",
+      "War"
+    ],
+    "tmdbId": 281338,
+    "note": "Western with apes. Caesar closes it out.",
+    "poster": "/3vYhLLxrTtZLysXtIWktmd57Snv.jpg",
+    "rank": 23
+  },
+  {
+    "id": "kong-skull-island-2017",
+    "title": "Kong: Skull Island",
+    "year": 2017,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "tmdbId": 293167,
+    "note": "Vietnam-era Kong. Samuel L. Jackson goes mad.",
+    "poster": "/r2517Vz9EhDhj88qwbDVj8DCRZN.jpg",
+    "rank": 47
+  },
+  {
+    "id": "san-andreas-2015",
+    "title": "San Andreas",
+    "year": 2015,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "tmdbId": 254128,
+    "note": "The Rock saves everyone. Fault line is the star.",
+    "poster": "/2Gfjn962aaFSD6eST6QU3oLDZTo.jpg"
+  },
+  {
+    "id": "rampage-2018",
+    "title": "Rampage",
+    "year": 2018,
+    "status": "watched",
+    "tier": "C",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "tmdbId": 427641,
+    "note": "Giant wolf, giant gator and The Rock. Brain off.",
+    "poster": "/MGADip4thVSErP34FAAfzFBTZ5.jpg"
+  },
+  {
+    "id": "the-tomorrow-war-2021",
+    "title": "The Tomorrow War",
+    "year": 2021,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "tmdbId": 588228,
+    "note": "Time travel and white spikes. Pratt does fine.",
+    "poster": "/34nDCQZwaEvsy4CFO5hkGRFDCVU.jpg",
+    "rank": 84
+  },
+  {
+    "id": "gemini-man-2019",
+    "title": "Gemini Man",
+    "year": 2019,
+    "status": "watched",
+    "tier": "D",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "tmdbId": 453405,
+    "note": "Will Smith vs young Will Smith. 120 fps nobody liked.",
+    "poster": "/49hNtMyJ9Fbapgi2nATtuBYvtBz.jpg"
+  },
+  {
+    "id": "real-steel-2011",
+    "title": "Real Steel",
+    "year": 2011,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Drama"
+    ],
+    "tmdbId": 39254,
+    "note": "Rock Em Sock Em Robots with a heart. Hugh Jackman and a kid.",
+    "poster": "/4GIeI5K5YdDUkR3mNQBoScpSFEf.jpg",
+    "rank": 85
+  },
+  {
+    "id": "the-batman-2022",
+    "title": "The Batman",
+    "year": 2022,
+    "status": "watched",
+    "tier": "A",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "tmdbId": 414906,
+    "note": "Noir detective. The Batmobile chase is huge.",
+    "poster": "/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+    "rank": 28
+  },
+  {
+    "id": "the-hunger-games-2012",
+    "title": "The Hunger Games",
+    "year": 2012,
+    "status": "watched",
+    "tier": "B",
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 70160,
+    "note": "Katniss volunteers. Good first, then diluted.",
+    "poster": "/apa5G43Hha7kH7wJG0gkkHT7FA9.jpg",
+    "rank": 87
+  },
+  {
+    "id": "atomic-blonde-2017",
+    "title": "Atomic Blonde",
+    "year": 2017,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tmdbId": 341013,
+    "note": "Charlize Theron one-take stair fight. Sold.",
+    "poster": "/kV9R5h0Yct1kR8Hf8sJ1nX0Vz4x.jpg"
+  },
+  {
+    "id": "gladiator-ii-2024",
+    "title": "Gladiator II",
+    "year": 2024,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "tmdbId": 558449,
+    "note": "Gladiator is S tier. Need to see if it measures up.",
+    "poster": "/2cxhvwyEwRlysAmRH4iodkvo0z5.jpg"
+  },
+  {
+    "id": "kick-ass-2010",
+    "title": "Kick-Ass",
+    "year": 2010,
+    "status": "watchlist",
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "tmdbId": 23483,
+    "note": "Hit-Girl. Everyone says to watch it.",
+    "poster": "/iHMbrTHJwocsNvo5murCBw0CwTo.jpg"
+  }
+]

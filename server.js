@@ -1,202 +1,54 @@
-const express = require("express")
-const axios = require("axios")
-const dotenv = require("dotenv")
-const cors = require("cors")
-const { fetchTopAlbumsRaw } = require("./lastfmClient")
-const musicCache = require("./musicCache")
+import { readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
+import express from 'express'
+import cors from 'cors'
+import compression from 'compression'
+import { VIEWS, filterMovies, groupTiers, sortAll, watchLanes, tierShares, heroPicks, hotTakes, genreStats } from './lib/movies.js'
 
-dotenv.config()
-const app = express()
-app.use(cors())
-app.use(express.json())
+const movies = JSON.parse(readFileSync(new URL('./data/movies.json', import.meta.url), 'utf8'))
 
-musicCache.startScheduler(
-  Number(process.env.MUSIC_CACHE_REFRESH_MS) || 6 * 60 * 60 * 1000,
-)
-
-const SPOTIFY_TOKEN_URL = "https://accounts.spotify.com/api/token"
-const SPOTIFY_NOW_PLAYING_URL =
-  "https://api.spotify.com/v1/me/player/currently-playing"
-const LASTFM_BASE_URL = "https://ws.audioscrobbler.com/2.0/"
-
-// LAST.FM SERVICES
-
-// Proxy for Recent Tracks
-app.get("/api/lastfm/recent", async (req, res) => {
-  try {
-    const { LASTFM_API_KEY, LASTFM_USERNAME } = process.env
-    const response = await axios.get(LASTFM_BASE_URL, {
-      params: {
-        method: "user.getrecenttracks",
-        user: LASTFM_USERNAME,
-        api_key: LASTFM_API_KEY,
-        format: "json",
-        limit: 5,
-      },
-    })
-
-    // Map the data here so the frontend stays "dumb" and light
-    const tracks = response.data.recenttracks.track.map((track) => ({
-      name: track.name,
-      artist: track.artist["#text"],
-      image: track.image[3]["#text"] || track.image[2]["#text"],
-      url: track.url,
-      nowPlaying: track["@attr"]?.nowplaying === "true",
-      date: track.date ? new Date(track.date.uts * 1000) : new Date(),
-    }))
-
-    res.json(tracks)
-  } catch (error) {
-    res.status(500).json({ error: "Failed to fetch Last.fm recent tracks" })
-  }
-})
-
-// Proxy for Top Data (Tracks & Artists)
-app.get("/api/lastfm/top", async (req, res) => {
-  const { period = "7day", limit = 5, type = "track" } = req.query
-  const method = type === "artist" ? "user.gettopartists" : "user.gettoptracks"
-
-  try {
-    const response = await axios.get(LASTFM_BASE_URL, {
-      params: {
-        method,
-        user: process.env.LASTFM_USERNAME,
-        api_key: process.env.LASTFM_API_KEY,
-        format: "json",
-        period,
-        limit,
-      },
-    })
-
-    const data = response.data.toptracks || response.data.topartists
-    res.json(data.track || data.artist)
-  } catch (error) {
-    res.status(500).json({ error: "Failed to fetch Last.fm top data" })
-  }
-})
-
-// Proxy for Last.fm User Info
-app.get("/api/lastfm/user-info", async (req, res) => {
-  try {
-    const { LASTFM_API_KEY, LASTFM_USERNAME } = process.env
-    const response = await axios.get(LASTFM_BASE_URL, {
-      params: {
-        method: "user.getinfo",
-        user: LASTFM_USERNAME,
-        api_key: LASTFM_API_KEY,
-        format: "json",
-      },
-    })
-
-    if (!response.data.user)
-      return res.status(404).json({ error: "User not found" })
-
-    const user = response.data.user
-    res.json({
-      name: user.name,
-      playcount: parseInt(user.playcount),
-      country: user.country,
-      image: user.image[3]["#text"] || user.image[2]["#text"],
-      registered: new Date(parseInt(user.registered.unixtime) * 1000),
-      url: user.url,
-    })
-  } catch (error) {
-    res.status(500).json({ error: "Failed to fetch Last.fm user info" })
-  }
-})
-
-// Listening activity: daily counts (90d) + derived weekly trend, cached
-app.get("/api/lastfm/activity", (req, res) => {
-  musicCache.ensureFreshOrStale()
-  const daily = musicCache.getDailyCounts()
-  const weekly = musicCache.getWeeklyTrend()
-  res.json({
-    daily: daily.data,
-    weekly: weekly.data,
-    updatedAt: daily.updatedAt,
-  })
-})
-
-// Genre/tag cloud aggregated from top artists' tags, cached
-app.get("/api/lastfm/genres", (req, res) => {
-  musicCache.ensureFreshOrStale()
-  const genres = musicCache.getGenreCloud()
-  res.json({ tags: genres.data, updatedAt: genres.updatedAt })
-})
-
-// Top albums for the given period, fetched live (single Last.fm call, same
-// pattern as the existing /top route — not part of the heavy cache)
-app.get("/api/lastfm/top-albums", async (req, res) => {
-  const { period = "7day", limit = 10 } = req.query
-  try {
-    const albums = await fetchTopAlbumsRaw(period, limit)
-    res.json(
-      albums.map((album) => ({
-        name: album.name,
-        artist: album.artist?.name || album.artist?.["#text"] || album.artist,
-        playcount: parseInt(album.playcount, 10) || 0,
-        image: album.image?.[3]?.["#text"] || album.image?.[2]?.["#text"] || null,
-        url: album.url,
-      })),
-    )
-  } catch (error) {
-    res.status(500).json({ error: "Failed to fetch Last.fm top albums" })
-  }
-})
-
-// SPOTIFY NOW PLAYING
-
-const getSpotifyAccessToken = async () => {
-  const { SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET, SPOTIFY_REFRESH_TOKEN } =
-    process.env
-  const credentials = Buffer.from(
-    `${SPOTIFY_CLIENT_ID}:${SPOTIFY_CLIENT_SECRET}`,
-  ).toString("base64")
-
-  const response = await axios.post(
-    SPOTIFY_TOKEN_URL,
-    new URLSearchParams({
-      grant_type: "refresh_token",
-      refresh_token: SPOTIFY_REFRESH_TOKEN,
-    }),
-    {
-      headers: {
-        Authorization: `Basic ${credentials}`,
-        "Content-Type": "application/x-www-form-urlencoded",
-      },
-    },
-  )
-  return response.data.access_token
+// The list only changes on deploy, so everything the page derives from it is computed once at boot.
+const watched = movies.filter((m) => m.status === 'watched').length
+const wall = heroPicks(movies)
+const overview = {
+  watched,
+  total: movies.length,
+  wall,
+  takes: hotTakes(movies),
+  genres: genreStats(movies),
+  shares: tierShares(movies).map((t) => ({ ...t, pct: Math.round((t.count / watched) * 100) })),
+  verdict: `${watched} watched, ${wall.length} peak, ${movies.filter((m) => m.tier === 'D').length} regrets, ${movies.length - watched} to go.`,
 }
 
-app.get("/api/spotify/now-playing", async (req, res) => {
-  try {
-    const accessToken = await getSpotifyAccessToken()
+const origins = (process.env.ALLOWED_ORIGINS ?? 'https://dev.ankushcs.site,http://localhost:5173,http://127.0.0.1:5173').split(',')
+const cache = 'public, max-age=300, stale-while-revalidate=86400'
 
-    const response = await axios.get(SPOTIFY_NOW_PLAYING_URL, {
-      headers: {
-        Authorization: `Bearer ${accessToken}`,
-      },
-    })
+export function createApp() {
+  const app = express()
+  app.disable('x-powered-by')
+  app.use(cors({ origin: origins, methods: ['GET'] }))
+  app.use(compression())
 
-    if (response.data && response.data.item) {
-      return res.json({
-        song: response.data.item.name,
-        artist: response.data.item.artists
-          .map((artist) => artist.name)
-          .join(", "),
-        image: response.data.item.album.images[0]?.url || null,
-      })
-    }
+  app.get('/health', (_req, res) => res.json({ ok: true, movies: movies.length }))
 
-    return res.json({ message: "No song playing" })
-  } catch (error) {
-    return res.status(500).json({ error: "Failed to fetch Spotify data" })
-  }
-})
+  app.get('/api/movies/overview', (_req, res) => res.set('Cache-Control', cache).json(overview))
 
-const PORT = process.env.PORT || 3000
+  app.get('/api/movies', (req, res) => {
+    const view = VIEWS.includes(req.query.view) ? req.query.view : 'tiers'
+    const query = String(req.query.q ?? '').slice(0, 100)
+    const genre = String(req.query.genre ?? '').slice(0, 40)
+    const found = filterMovies(movies, { view, query, genre })
+    const body = { view, count: found.length }
+    if (view === 'tiers') body.tiers = groupTiers(found)
+    else if (view === 'all') body.movies = sortAll(found)
+    else body.queue = watchLanes(query || genre ? found.map(({ queue: _q, ...m }) => m) : found)
+    res.set('Cache-Control', cache).json(body)
+  })
 
-app.listen(PORT, () => {
-  console.log(`Server is running on http://localhost:${PORT}`)
-})
+  return app
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const port = process.env.PORT || 3000
+  createApp().listen(port, () => console.log(`Movies API on :${port}`))
+}
