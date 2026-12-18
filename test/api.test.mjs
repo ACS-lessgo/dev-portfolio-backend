@@ -30,8 +30,8 @@ test('list: tiers grouped, search and bad view handled', async () => {
 })
 
 test('cors allows the site and not strangers', async () => {
-  const ok = await get('/health', { Origin: 'https://dev.ankushcs.site' })
-  assert.equal(ok.r.headers.get('access-control-allow-origin'), 'https://dev.ankushcs.site')
+  const ok = await get('/health', { Origin: 'https://dev-portfolio-omega-gray.vercel.app' })
+  assert.equal(ok.r.headers.get('access-control-allow-origin'), 'https://dev-portfolio-omega-gray.vercel.app')
   const no = await get('/health', { Origin: 'https://evil.example' })
   assert.equal(no.r.headers.get('access-control-allow-origin'), null)
 })

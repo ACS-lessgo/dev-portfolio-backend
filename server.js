@@ -20,7 +20,7 @@ const overview = {
   verdict: `${watched} watched, ${wall.length} peak, ${movies.filter((m) => m.tier === 'D').length} regrets, ${movies.length - watched} to go.`,
 }
 
-const origins = (process.env.ALLOWED_ORIGINS ?? 'https://dev.ankushcs.site,http://localhost:5173,http://127.0.0.1:5173').split(',')
+const origins = (process.env.ALLOWED_ORIGINS ?? 'https://dev-portfolio-omega-gray.vercel.app,http://localhost:5173,http://127.0.0.1:5173').split(',')
 const cache = 'public, max-age=300, stale-while-revalidate=86400'
 
 export function createApp() {
